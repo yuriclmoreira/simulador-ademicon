@@ -51,193 +51,607 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
             </div>
         </div>
         
-        <div class="flex items-center gap-2">
-            <button id="nav-btn-home" onclick="switchTab('home')" class="flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-black shadow-lg">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
-                <span class="hidden sm:inline">Home</span>
+        <!-- Botões desktop (lg+) -->
+        <div class="hidden lg:flex items-center gap-2">
+            <button id="nav-btn-home" onclick="switchTab('home')" class="flex items-center gap-2 px-3 py-2 rounded-full text-xs font-bold transition-all bg-white text-black shadow-lg">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                Home
             </button>
-            <button id="nav-btn-venda" onclick="switchTab('venda')" class="flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7L13.5 15.5 8.5 10.5 2 17M16 7h6v6"/></svg>
-                <span class="hidden sm:inline">Venda</span>
+            <button id="nav-btn-como-funciona" onclick="switchTab('como-funciona')" class="flex items-center gap-2 px-3 py-2 rounded-full text-xs font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                Como Funciona
             </button>
-            <button id="nav-btn-rendendo" onclick="switchTab('rendendo')" class="flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                <span class="hidden sm:inline">Investimento</span>
+            <button id="nav-btn-venda" onclick="switchTab('venda')" class="flex items-center gap-2 px-3 py-2 rounded-full text-xs font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7L13.5 15.5 8.5 10.5 2 17M16 7h6v6"/></svg>
+                Venda
             </button>
-            <button id="nav-btn-aposentadoria" onclick="switchTab('aposentadoria')" class="flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                <span class="hidden sm:inline">Aposentadoria</span>
+            <button id="nav-btn-aposentadoria" onclick="switchTab('aposentadoria')" class="flex items-center gap-2 px-3 py-2 rounded-full text-xs font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                Aposentadoria
             </button>
-            <button id="nav-btn-poder" onclick="switchTab('poder')" class="flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m0-18a9 9 0 0 1 9 9m-9-9a9 9 0 0 0-9 9m9 9a9 9 0 0 1-9-9m9 9a9 9 0 0 0 9-9"/></svg>
-                <span class="hidden sm:inline">Blindagem</span>
+            <button id="nav-btn-rendendo" onclick="switchTab('rendendo')" class="flex items-center gap-2 px-3 py-2 rounded-full text-xs font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                Aplicação
             </button>
-            <button id="nav-btn-panorama" onclick="switchTab('panorama')" class="flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="M15 3v18"/><path d="M3 9h18"/><path d="M3 15h18"/></svg>
-                <span class="hidden sm:inline">Panorama</span>
+            <button id="nav-btn-poder" onclick="switchTab('poder')" class="flex items-center gap-2 px-3 py-2 rounded-full text-xs font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m0-18a9 9 0 0 1 9 9m-9-9a9 9 0 0 0-9 9m9 9a9 9 0 0 1-9-9m9 9a9 9 0 0 0 9-9"/></svg>
+                Blindagem
+            </button>
+        </div>
+
+        <!-- Botão hamburger (mobile/tablet) -->
+        <div class="lg:hidden flex items-center gap-3">
+            <span id="mobile-tab-label" class="text-xs font-black text-white uppercase tracking-wide">Home</span>
+            <button onclick="toggleMobileMenu()" id="hamburger-btn" class="p-2 rounded-xl border border-zinc-700 text-zinc-400 hover:text-white hover:border-zinc-500 transition-all">
+                <svg id="hamburger-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
         </div>
     </div>
 </nav>
 
+<!-- Menu mobile dropdown -->
+<div id="mobile-menu" class="hidden fixed top-16 left-0 w-full bg-zinc-950/98 backdrop-blur-xl border-b border-zinc-800 z-[99] lg:hidden">
+    <div class="max-w-7xl mx-auto px-4 py-3 grid grid-cols-2 gap-2">
+        <button onclick="switchTab('home'); toggleMobileMenu()" id="mob-btn-home" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-white text-black">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            Home
+        </button>
+        <button onclick="switchTab('como-funciona'); toggleMobileMenu()" id="mob-btn-como-funciona" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-zinc-800 text-zinc-300 hover:bg-zinc-700">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            Como Funciona
+        </button>
+        <button onclick="switchTab('venda'); toggleMobileMenu()" id="mob-btn-venda" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-zinc-800 text-zinc-300 hover:bg-zinc-700">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7L13.5 15.5 8.5 10.5 2 17M16 7h6v6"/></svg>
+            Venda
+        </button>
+        <button onclick="switchTab('aposentadoria'); toggleMobileMenu()" id="mob-btn-aposentadoria" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-zinc-800 text-zinc-300 hover:bg-zinc-700">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Aposentadoria
+        </button>
+        <button onclick="switchTab('rendendo'); toggleMobileMenu()" id="mob-btn-rendendo" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-zinc-800 text-zinc-300 hover:bg-zinc-700">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            Aplicação
+        </button>
+        <button onclick="switchTab('poder'); toggleMobileMenu()" id="mob-btn-poder" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-zinc-800 text-zinc-300 hover:bg-zinc-700">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m0-18a9 9 0 0 1 9 9m-9-9a9 9 0 0 0-9 9m9 9a9 9 0 0 1-9-9m9 9a9 9 0 0 0 9-9"/></svg>
+            Blindagem
+        </button>
+    </div>
+</div>
+
 <main class="max-w-7xl mx-auto pt-24 pb-20 px-4">
-    
+
     <!-- ========== HOME / LANDING PAGE ========== -->
     <div id="content-home" class="tab-content">
-        <div class="max-w-4xl mx-auto">
-            
-            <!-- Menu Informativo -->
-            <button onclick="toggleInfo('home')" class="mb-6 w-full text-left px-4 py-3 bg-zinc-900/50 border border-zinc-800/50 rounded-xl hover:border-emerald-600/30 transition-all flex items-center justify-between group">
-                <span class="text-xs text-zinc-500 group-hover:text-zinc-400 flex items-center gap-2">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-                    Por que investir através do consórcio?
-                </span>
-                <svg id="home-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-zinc-600 transition-transform"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div id="home-info" class="hidden mb-6 px-4 py-3 bg-zinc-900/30 border border-zinc-800/30 rounded-xl">
-                <p class="text-xs text-zinc-500 leading-relaxed">O consórcio imobiliário permite acesso a crédito alto com parcelas acessíveis. Você pode vender a carta contemplada e lucrar, ou usar o bem para gerar renda passiva.</p>
-            </div>
-            
-            <!-- SEÇÃO 1: O PROBLEMA -->
-            <section class="mb-24 text-center">
-                <div class="inline-flex items-center justify-center p-4 bg-red-600/10 text-red-500 rounded-full mb-6">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+
+        <!-- ========== HERO ========== -->
+        <div class="relative overflow-hidden mb-0">
+            <!-- Fundo gradiente sutil -->
+            <div class="absolute inset-0 bg-gradient-to-br from-red-900/10 via-transparent to-transparent pointer-events-none"></div>
+
+            <div class="max-w-4xl mx-auto pt-6 pb-16 px-0 text-center relative">
+
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-red-600/10 border border-red-600/20 rounded-full mb-8">
+                    <span class="w-1.5 h-1.5 bg-red-500 rounded-full animate-pulse"></span>
+                    <span class="text-[11px] font-black text-red-400 uppercase tracking-widest">Ademicon Consórcios</span>
                 </div>
-                <h1 class="text-4xl md:text-6xl font-black mb-8 text-white tracking-tighter">
-                    Seu dinheiro está <span class="text-red-500 underline decoration-wavy">morrendo</span>.
+
+                <!-- Headline principal -->
+                <h1 class="text-4xl sm:text-6xl font-black tracking-tighter text-white leading-[1.05] mb-6">
+                    Construa patrimônio<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-red-400">sem pagar juros.</span>
                 </h1>
-                <p class="text-xl text-zinc-500 leading-relaxed max-w-2xl mx-auto">
-                    A inflação é como um furo no seu balde. Se você deixar o dinheiro parado, ele perde valor de compra todos os dias. Investir não é para ficar rico rápido, é para <strong class="text-white">parar de ficar pobre devagar</strong>.
+
+                <p class="text-zinc-400 text-base sm:text-lg max-w-xl mx-auto leading-relaxed mb-10">
+                    O consórcio é a forma mais inteligente de planejar o futuro — sem entrada, sem juros e com crédito garantido para realizar seu objetivo.
                 </p>
-            </section>
 
-            <!-- SEÇÃO 2: O CARDÁPIO -->
-            <section class="mb-24">
-                <h2 class="text-2xl font-black mb-12 text-center text-white uppercase tracking-widest">O Cardápio de Investimentos</h2>
-                
-                <div class="grid grid-cols-1 gap-4">
-                    <!-- NÍVEL 1 -->
-                    <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl flex flex-col md:flex-row items-center gap-6 hover:border-emerald-600/50 transition-all group">
-                        <div class="w-14 h-14 bg-emerald-600/20 text-emerald-500 rounded-xl flex items-center justify-center shrink-0">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <!-- CTAs -->
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <button onclick="switchTab('como-funciona')"
+                        class="px-8 py-3.5 bg-red-600 hover:bg-red-500 text-white font-black rounded-2xl uppercase tracking-wide text-sm transition-all hover:scale-105 flex items-center justify-center gap-2">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                        Como funciona
+                    </button>
+                    <button onclick="switchTab('venda')"
+                        class="px-8 py-3.5 bg-zinc-800 hover:bg-zinc-700 text-white font-black rounded-2xl uppercase tracking-wide text-sm transition-all border border-zinc-700 flex items-center justify-center gap-2">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7L13.5 15.5 8.5 10.5 2 17M16 7h6v6"/></svg>
+                        Abrir simulador
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== NÚMEROS ========== -->
+        <div class="max-w-4xl mx-auto mb-16">
+            <div class="grid grid-cols-3 gap-4">
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 text-center">
+                    <p class="text-2xl sm:text-3xl font-black text-white mb-1">+35</p>
+                    <p class="text-[11px] text-zinc-500 font-bold uppercase tracking-widest">anos no mercado</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 text-center">
+                    <p class="text-2xl sm:text-3xl font-black text-white mb-1">+300</p>
+                    <p class="text-[11px] text-zinc-500 font-bold uppercase tracking-widest">clientes atendidos</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5 text-center">
+                    <p class="text-2xl sm:text-3xl font-black text-white mb-1">30M+</p>
+                    <p class="text-[11px] text-zinc-500 font-bold uppercase tracking-widest">comercializados</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== CREDIBILIDADE ========== -->
+        <div class="max-w-4xl mx-auto mb-14">
+
+            <!-- Selo principal -->
+            <div class="flex items-center justify-center gap-3 mb-8">
+                <div class="h-px flex-1 bg-zinc-800"></div>
+                <div class="flex items-center gap-2 px-4 py-1.5 bg-zinc-900 border border-zinc-700 rounded-full">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#D03025" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <span class="text-[11px] font-black text-zinc-400 uppercase tracking-widest">Regulamentada pelo Banco Central do Brasil</span>
+                </div>
+                <div class="h-px flex-1 bg-zinc-800"></div>
+            </div>
+
+            <!-- Números grandes da Ademicon -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 text-center">
+                    <p class="text-2xl font-black text-white mb-0.5">R$47<span class="text-red-500">bi</span></p>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest leading-tight">créditos comercializados em 2025</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 text-center">
+                    <p class="text-2xl font-black text-white mb-0.5">531<span class="text-red-500">mil</span></p>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest leading-tight">famílias atendidas</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 text-center">
+                    <p class="text-2xl font-black text-white mb-0.5">300<span class="text-red-500">+</span></p>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest leading-tight">lojas no Brasil e exterior</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 text-center">
+                    <p class="text-2xl font-black text-white mb-0.5">4<span class="text-red-500">ª</span></p>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest leading-tight">maior do Brasil em créditos ativos</p>
+                </div>
+            </div>
+
+            <!-- Provas sociais / depoimentos -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
+                    <div class="flex gap-1 mb-3">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <p class="text-zinc-300 text-xs leading-relaxed mb-3 italic">"Marcelo e eu fomos surpreendidos com a rapidez da contemplação. Achávamos que levaria 10 anos. Com a estratégia certa de lance, aconteceu muito antes."</p>
+                    <p class="text-[10px] font-black text-zinc-500 uppercase tracking-widest">Flaécia · Consórcio Imóvel</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
+                    <div class="flex gap-1 mb-3">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <p class="text-zinc-300 text-xs leading-relaxed mb-3 italic">"Sou cliente Ademicon há 13 anos, sempre investindo em patrimônio. O atendimento é uma consultoria personalizada — nunca me senti só nesse processo."</p>
+                    <p class="text-[10px] font-black text-zinc-500 uppercase tracking-widest">Rafael · 13 anos como cliente</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">
+                    <div class="flex gap-1 mb-3">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <p class="text-zinc-300 text-xs leading-relaxed mb-3 italic">"Com o consórcio da Ademicon, evitei dívidas altas e construí um patrimônio seguro. Hoje tenho imóveis residenciais e comerciais para minha aposentadoria."</p>
+                    <p class="text-[10px] font-black text-zinc-500 uppercase tracking-widest">Paulo Fernando · Aposentadoria imobiliária</p>
+                </div>
+            </div>
+
+            <!-- Badges de confiança -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                <div class="flex items-center gap-2 p-3 bg-zinc-900/50 border border-zinc-800/50 rounded-xl">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span class="text-[10px] font-bold text-zinc-400">0% de juros</span>
+                </div>
+                <div class="flex items-center gap-2 p-3 bg-zinc-900/50 border border-zinc-800/50 rounded-xl">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span class="text-[10px] font-bold text-zinc-400">Sem entrada</span>
+                </div>
+                <div class="flex items-center gap-2 p-3 bg-zinc-900/50 border border-zinc-800/50 rounded-xl">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span class="text-[10px] font-bold text-zinc-400">Fiscalizada pelo BACEN</span>
+                </div>
+                <div class="flex items-center gap-2 p-3 bg-zinc-900/50 border border-zinc-800/50 rounded-xl">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span class="text-[10px] font-bold text-zinc-400">+35 anos no mercado</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== ACESSO RÁPIDO AOS SIMULADORES ========== -->
+        <div class="max-w-4xl mx-auto mb-6">
+            <p class="text-[11px] font-black text-zinc-600 uppercase tracking-widest mb-4 text-center">Simuladores disponíveis</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                <button onclick="switchTab('venda')" class="group bg-zinc-900 border border-zinc-800 hover:border-red-600/50 rounded-xl p-4 text-left transition-all">
+                    <div class="bg-red-600/20 p-2.5 rounded-lg w-fit mb-3 group-hover:bg-red-600/30 transition-all">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D03025" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7L13.5 15.5 8.5 10.5 2 17M16 7h6v6"/></svg>
+                    </div>
+                    <p class="font-black text-white text-sm">Venda</p>
+                    <p class="text-zinc-600 text-[10px] mt-0.5">Revenda da carta</p>
+                </button>
+                <button onclick="switchTab('aposentadoria')" class="group bg-zinc-900 border border-zinc-800 hover:border-emerald-600/50 rounded-xl p-4 text-left transition-all">
+                    <div class="bg-emerald-600/20 p-2.5 rounded-lg w-fit mb-3 group-hover:bg-emerald-600/30 transition-all">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <p class="font-black text-white text-sm">Aposentadoria</p>
+                    <p class="text-zinc-600 text-[10px] mt-0.5">Renda com aluguel</p>
+                </button>
+                <button onclick="switchTab('rendendo')" class="group bg-zinc-900 border border-zinc-800 hover:border-amber-600/50 rounded-xl p-4 text-left transition-all">
+                    <div class="bg-amber-600/20 p-2.5 rounded-lg w-fit mb-3 group-hover:bg-amber-600/30 transition-all">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <p class="font-black text-white text-sm">Aplicação</p>
+                    <p class="text-zinc-600 text-[10px] mt-0.5">Crédito rendendo</p>
+                </button>
+                <button onclick="switchTab('poder')" class="group bg-zinc-900 border border-zinc-800 hover:border-blue-600/50 rounded-xl p-4 text-left transition-all">
+                    <div class="bg-blue-600/20 p-2.5 rounded-lg w-fit mb-3 group-hover:bg-blue-600/30 transition-all">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <p class="font-black text-white text-sm">Blindagem</p>
+                    <p class="text-zinc-600 text-[10px] mt-0.5">Parcela vs salário</p>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ========== ABA: COMO FUNCIONA ========== -->
+    <div id="content-como-funciona" class="tab-content hidden">
+
+        <!-- ANIMAÇÃO FULLSCREEN: replica o TSX original -->
+        <div class="flex flex-col" style="height:calc(100vh - 64px); min-height: 600px;">
+
+            <!-- Barra topo: passo + dots -->
+            <div class="shrink-0 flex items-center justify-between px-6 py-3 border-b border-zinc-800 bg-zinc-950">
+                <span class="text-xs font-black text-white hidden sm:block tracking-tight">Como funciona o Consórcio</span>
+                <span id="cf-step-label" class="text-[11px] font-black text-red-400 uppercase tracking-widest">Passo 1 de 5</span>
+                <div class="flex items-center gap-2">
+                    <div id="cf-dot-0" style="height:8px;border-radius:9999px;background:#dc2626;width:32px;transition:all .5s"></div>
+                    <div id="cf-dot-1" style="height:8px;border-radius:9999px;background:#3f3f46;width:8px;transition:all .5s"></div>
+                    <div id="cf-dot-2" style="height:8px;border-radius:9999px;background:#3f3f46;width:8px;transition:all .5s"></div>
+                    <div id="cf-dot-3" style="height:8px;border-radius:9999px;background:#3f3f46;width:8px;transition:all .5s"></div>
+                    <div id="cf-dot-4" style="height:8px;border-radius:9999px;background:#3f3f46;width:8px;transition:all .5s"></div>
+                </div>
+            </div>
+
+            <!-- Corpo: palco esquerdo + painel direito -->
+            <div class="flex flex-col md:flex-row flex-1 overflow-hidden">
+
+                <!-- ======= PALCO VISUAL ======= -->
+                <div class="relative flex-1 overflow-hidden" style="background:#080810; min-height:300px;">
+
+                    <!-- SVG linhas contínuas (passo 3: contemplados → assembleia) -->
+                    <svg id="cf-lines-assembleia" class="absolute inset-0 w-full h-full pointer-events-none" style="opacity:0;transition:opacity .7s;z-index:1">
+                        <line x1="25%" y1="25%" x2="18%" y2="50%" stroke="#6d28d9" stroke-width="2" opacity="0.7"/>
+                        <line x1="50%" y1="15%" x2="18%" y2="50%" stroke="#d97706" stroke-width="2" opacity="0.7"/>
+                        <line x1="75%" y1="25%" x2="18%" y2="50%" stroke="#d97706" stroke-width="2" opacity="0.7"/>
+                    </svg>
+
+                    <!-- SVG linhas tracejadas (passo 4) -->
+                    <svg id="cf-lines" class="absolute inset-0 w-full h-full pointer-events-none" style="opacity:0;transition:opacity .7s;z-index:0">
+                        <line x1="25%" y1="25%" x2="50%" y2="50%" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4" class="cf-dash"/>
+                        <line x1="50%" y1="15%" x2="50%" y2="50%" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4" class="cf-dash"/>
+                        <line x1="75%" y1="25%" x2="50%" y2="50%" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4" class="cf-dash"/>
+                        <line x1="75%" y1="75%" x2="50%" y2="50%" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4" class="cf-dash"/>
+                        <line x1="50%" y1="82%" x2="50%" y2="50%" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4" class="cf-dash"/>
+                        <line x1="25%" y1="75%" x2="50%" y2="50%" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6,4" class="cf-dash"/>
+                    </svg>
+
+                    <!-- Fundo Comum (centro) -->
+                    <div id="cf-fundo" class="absolute flex flex-col items-center"
+                         style="left:50%;top:50%;transform:translate(-50%,-50%) scale(0.4);opacity:0;transition:all .8s;z-index:20">
+                        <div id="cf-fundo-ring" class="w-24 h-24 rounded-full flex items-center justify-center"
+                             style="background:rgba(185,28,28,0.85);box-shadow:0 0 20px rgba(220,38,38,0.4);transition:all .5s">
+                            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="1" x2="12" y2="23"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="text-xl font-black text-white mb-1">Nível 1: Renda Fixa (CDI)</h3>
-                            <p class="text-zinc-600 italic text-sm mb-2">"O Porto Seguro"</p>
-                            <p class="text-sm text-zinc-500 leading-relaxed">
-                                É quando você empresta dinheiro para o banco. É o mais seguro. Ideal para sua reserva de emergência. O rendimento é estável e você pode pegar o dinheiro a qualquer hora.
-                            </p>
+                        <span class="text-white text-[11px] font-black mt-3 uppercase tracking-widest">Fundo Comum</span>
+                    </div>
+
+                    <!-- Assembleia (passo 2) -->
+                    <div id="cf-assembleia" class="absolute flex flex-col items-center"
+                         style="left:18%;top:50%;transform:translate(-50%,-50%) scale(0.4);opacity:0;transition:all .7s;z-index:10">
+                        <div class="w-16 h-16 rounded-2xl flex items-center justify-center"
+                             style="background:#059669;box-shadow:0 0 24px rgba(16,185,129,0.5)">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                        </div>
+                        <span class="text-[10px] font-black mt-2 uppercase tracking-widest whitespace-nowrap px-3 py-1 rounded-full"
+                              style="color:#34d399;background:rgba(8,8,16,0.85)">Assembleia</span>
+                    </div>
+
+                    <!-- Participante 0 · 25%/25% · SORTEIO -->
+                    <div id="cf-p0" class="absolute flex flex-col items-center"
+                         style="left:25%;top:25%;transform:translate(-50%,-50%) scale(0);opacity:0;transition:all .6s;z-index:30">
+                        <div class="relative">
+                            <div id="cf-p0-av" class="w-16 h-16 rounded-full flex items-center justify-center transition-all duration-500"
+                                 style="background:#3f3f46;box-shadow:none">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            </div>
+                            <div id="cf-p0-key" class="absolute flex items-center justify-center w-7 h-7 rounded-full"
+                                 style="right:-6px;top:-6px;background:#10b981;opacity:0;transition:opacity .7s;z-index:40">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M12 12h9l1-3.5-1-3.5H12"/><line x1="15" y1="8.5" x2="15" y2="19"/><line x1="19" y1="8.5" x2="19" y2="19"/></svg>
+                            </div>
+                        </div>
+                        <div id="cf-p0-tag" class="mt-2 px-2.5 py-0.5 rounded-full text-[10px] font-black text-white whitespace-nowrap"
+                             style="background:#7c3aed;opacity:0;transition:opacity .5s;box-shadow:0 0 12px rgba(124,58,237,0.5)">SORTEIO</div>
+                    </div>
+
+                    <!-- Participante 1 · 50%/15% · LANCE -->
+                    <div id="cf-p1" class="absolute flex flex-col items-center"
+                         style="left:50%;top:15%;transform:translate(-50%,-50%) scale(0);opacity:0;transition:all .6s;transition-delay:.1s;z-index:30">
+                        <div class="relative">
+                            <div id="cf-p1-av" class="w-16 h-16 rounded-full flex items-center justify-center transition-all duration-500"
+                                 style="background:#3f3f46">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            </div>
+                            <div id="cf-p1-key" class="absolute flex items-center justify-center w-7 h-7 rounded-full"
+                                 style="right:-6px;top:-6px;background:#10b981;opacity:0;transition:opacity .7s;z-index:40">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M12 12h9l1-3.5-1-3.5H12"/><line x1="15" y1="8.5" x2="15" y2="19"/><line x1="19" y1="8.5" x2="19" y2="19"/></svg>
+                            </div>
+                        </div>
+                        <div id="cf-p1-tag" class="mt-2 px-2.5 py-0.5 rounded-full text-[10px] font-black text-white whitespace-nowrap"
+                             style="background:#d97706;opacity:0;transition:opacity .5s;box-shadow:0 0 12px rgba(217,119,6,0.5)">LANCE</div>
+                    </div>
+
+                    <!-- Participante 2 · 75%/25% · LANCE -->
+                    <div id="cf-p2" class="absolute flex flex-col items-center"
+                         style="left:75%;top:25%;transform:translate(-50%,-50%) scale(0);opacity:0;transition:all .6s;transition-delay:.2s;z-index:30">
+                        <div class="relative">
+                            <div id="cf-p2-av" class="w-16 h-16 rounded-full flex items-center justify-center transition-all duration-500"
+                                 style="background:#3f3f46">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            </div>
+                            <div id="cf-p2-key" class="absolute flex items-center justify-center w-7 h-7 rounded-full"
+                                 style="right:-6px;top:-6px;background:#10b981;opacity:0;transition:opacity .7s;z-index:40">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M12 12h9l1-3.5-1-3.5H12"/><line x1="15" y1="8.5" x2="15" y2="19"/><line x1="19" y1="8.5" x2="19" y2="19"/></svg>
+                            </div>
+                        </div>
+                        <div id="cf-p2-tag" class="mt-2 px-2.5 py-0.5 rounded-full text-[10px] font-black text-white whitespace-nowrap"
+                             style="background:#d97706;opacity:0;transition:opacity .5s;box-shadow:0 0 12px rgba(217,119,6,0.5)">LANCE</div>
+                    </div>
+
+                    <!-- Participantes 3,4,5 (sem destaque) -->
+                    <div id="cf-p3" class="absolute" style="left:75%;top:75%;transform:translate(-50%,-50%) scale(0);opacity:0;transition:all .6s;transition-delay:.3s;z-index:30">
+                        <div class="w-16 h-16 rounded-full flex items-center justify-center" style="background:#3f3f46">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                    </div>
+                    <div id="cf-p4" class="absolute" style="left:50%;top:82%;transform:translate(-50%,-50%) scale(0);opacity:0;transition:all .6s;transition-delay:.4s;z-index:30">
+                        <div class="w-16 h-16 rounded-full flex items-center justify-center" style="background:#3f3f46">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                    </div>
+                    <div id="cf-p5" class="absolute" style="left:25%;top:75%;transform:translate(-50%,-50%) scale(0);opacity:0;transition:all .6s;transition-delay:.5s;z-index:30">
+                        <div class="w-16 h-16 rounded-full flex items-center justify-center" style="background:#3f3f46">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d1d5db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
                         </div>
                     </div>
 
-                    <!-- NÍVEL 2 -->
-                    <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl flex flex-col md:flex-row items-center gap-6 hover:border-blue-600/50 transition-all">
-                        <div class="w-14 h-14 bg-blue-600/20 text-blue-500 rounded-xl flex items-center justify-center shrink-0">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                        </div>
-                        <div class="flex-1">
-                            <h3 class="text-xl font-black text-white mb-1">Nível 2: Tesouro Direto</h3>
-                            <p class="text-zinc-600 italic text-sm mb-2">"Emprestando para o País"</p>
-                            <p class="text-sm text-zinc-500 leading-relaxed">
-                                Aqui você empresta para o Governo Federal. É o investimento mais seguro do Brasil. Opções como o <strong class="text-white">IPCA+</strong> garantem que seu lucro será sempre acima da inflação.
-                            </p>
+                    <!-- Moedas voando para o centro -->
+                    <div id="cf-coins" style="display:none">
+                        <div class="cf-coin" style="--sx:25%;--sy:25%;animation-delay:0s"></div>
+                        <div class="cf-coin" style="--sx:50%;--sy:15%;animation-delay:.18s"></div>
+                        <div class="cf-coin" style="--sx:75%;--sy:25%;animation-delay:.36s"></div>
+                        <div class="cf-coin" style="--sx:75%;--sy:75%;animation-delay:.54s"></div>
+                        <div class="cf-coin" style="--sx:50%;--sy:82%;animation-delay:.72s"></div>
+                        <div class="cf-coin" style="--sx:25%;--sy:75%;animation-delay:.9s"></div>
+                    </div>
+                </div>
+
+                <!-- ======= PAINEL TEXTO ======= -->
+                <div class="shrink-0 w-full md:w-96 lg:w-[420px] flex flex-col border-t md:border-t-0 md:border-l border-zinc-800" style="background:#111114">
+
+                    <div class="flex-1 overflow-y-auto p-8 flex flex-col justify-center">
+                        <span id="cf-subtitle" class="block text-[11px] font-black text-red-400 uppercase tracking-widest mb-3"></span>
+                        <h2 id="cf-title" class="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight mb-4"></h2>
+                        <p id="cf-content" class="text-zinc-400 text-sm leading-relaxed mb-5"></p>
+
+                        <ul id="cf-details" class="space-y-3 mb-5 hidden">
+                            <li id="cf-d0" class="flex items-start gap-3 p-4 rounded-xl border border-zinc-700" style="background:#1c1c20">
+                                <span class="text-red-500 shrink-0 mt-0.5 text-sm">▸</span>
+                                <span class="text-zinc-300 text-xs leading-relaxed"></span>
+                            </li>
+                            <li id="cf-d1" class="flex items-start gap-3 p-4 rounded-xl border border-zinc-700" style="background:#1c1c20">
+                                <span class="text-red-500 shrink-0 mt-0.5 text-sm">▸</span>
+                                <span class="text-zinc-300 text-xs leading-relaxed"></span>
+                            </li>
+                        </ul>
+
+                        <div id="cf-obs" class="hidden p-4 rounded-xl border border-amber-600/30" style="background:rgba(217,119,6,0.08)">
+                            <div class="flex items-start gap-3">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" class="shrink-0 mt-0.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                                <p id="cf-obs-text" class="text-amber-300 text-xs leading-relaxed font-medium"></p>
+                            </div>
                         </div>
                     </div>
 
-                    <!-- NÍVEL 3 -->
-                    <div class="bg-zinc-900 border border-zinc-800 p-6 rounded-2xl flex flex-col md:flex-row items-center gap-6 hover:border-purple-600/50 transition-all">
-                        <div class="w-14 h-14 bg-purple-600/20 text-purple-500 rounded-xl flex items-center justify-center shrink-0">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 7h10v10H7z"/></svg>
+                    <!-- Controles prev/next -->
+                    <div class="shrink-0 flex items-center justify-between px-8 py-5 border-t border-zinc-800">
+                        <button id="cf-prev" onclick="cfPrev()"
+                            class="p-3 rounded-xl border border-zinc-700 text-zinc-400 hover:text-white hover:border-zinc-500 transition-all"
+                            style="opacity:.3;cursor:not-allowed">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+                        </button>
+                        <button id="cf-next" onclick="cfNext()"
+                            class="flex items-center gap-2 px-8 py-3 rounded-2xl font-black text-sm uppercase tracking-widest text-white transition-all"
+                            style="background:#dc2626">
+                            Avançar
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modalidades abaixo -->
+        <div class="max-w-4xl mx-auto px-4 py-14">
+            <p class="text-[11px] font-black text-zinc-600 uppercase tracking-widest mb-6 text-center">Escolha uma modalidade para ver detalhes</p>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <button onclick="abrirModal('imovel')" class="group bg-zinc-900 border border-zinc-800 hover:border-red-600/50 rounded-2xl p-6 flex flex-col items-center gap-3 transition-all hover:scale-105">
+                    <div class="bg-red-600/20 p-4 rounded-2xl group-hover:bg-red-600/30 transition-all">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D03025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    </div>
+                    <span class="text-white font-black text-sm uppercase tracking-wide">Imóvel</span>
+                    <span class="text-zinc-600 text-[10px] font-bold uppercase">220–240 meses</span>
+                </button>
+                <button onclick="abrirModal('veiculo')" class="group bg-zinc-900 border border-zinc-800 hover:border-blue-600/50 rounded-2xl p-6 flex flex-col items-center gap-3 transition-all hover:scale-105">
+                    <div class="bg-blue-600/20 p-4 rounded-2xl group-hover:bg-blue-600/30 transition-all">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    </div>
+                    <span class="text-white font-black text-sm uppercase tracking-wide">Veículo</span>
+                    <span class="text-zinc-600 text-[10px] font-bold uppercase">90 meses</span>
+                </button>
+                <button onclick="abrirModal('servico')" class="group bg-zinc-900 border border-zinc-800 hover:border-emerald-600/50 rounded-2xl p-6 flex flex-col items-center gap-3 transition-all hover:scale-105">
+                    <div class="bg-emerald-600/20 p-4 rounded-2xl group-hover:bg-emerald-600/30 transition-all">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                    </div>
+                    <span class="text-white font-black text-sm uppercase tracking-wide">Serviço</span>
+                    <span class="text-zinc-600 text-[10px] font-bold uppercase">50 meses</span>
+                </button>
+                <button onclick="abrirModal('bens')" class="group bg-zinc-900 border border-zinc-800 hover:border-amber-600/50 rounded-2xl p-6 flex flex-col items-center gap-3 transition-all hover:scale-105">
+                    <div class="bg-amber-600/20 p-4 rounded-2xl group-hover:bg-amber-600/30 transition-all">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+                    </div>
+                    <span class="text-white font-black text-sm uppercase tracking-wide">Outros Bens</span>
+                    <span class="text-zinc-600 text-[10px] font-bold uppercase">100 meses</span>
+                </button>
+            </div>
+        </div>
+    
+        <!-- ===== SIMULADOR DE LANCES ===== -->
+        <div class="max-w-5xl mx-auto px-4 pb-14">
+
+            <div class="flex items-center gap-4 mb-10">
+                <div class="h-px flex-1 bg-zinc-800"></div>
+                <div class="flex items-center gap-2 px-4 py-1.5 bg-zinc-900 border border-amber-600/30 rounded-full">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8.01" y2="10"/><line x1="12" y1="10" x2="12.01" y2="10"/><line x1="16" y1="10" x2="16.01" y2="10"/></svg>
+                    <span class="text-[11px] font-black text-amber-400 uppercase tracking-widest">Simulador de Lances</span>
+                </div>
+                <div class="h-px flex-1 bg-zinc-800"></div>
+            </div>
+
+            <div class="text-center mb-8">
+                <h2 class="text-2xl font-black text-white tracking-tight mb-2">Qual a melhor estratégia de lance?</h2>
+                <p class="text-zinc-500 text-sm max-w-lg mx-auto">Descubra quanto você precisa ofertar e o crédito que vai receber após a contemplação.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 space-y-4">
+                    <p class="text-[11px] font-black text-zinc-500 uppercase tracking-widest mb-2">1. Escolha o tipo de lance</p>
+                    <div id="lance-card-fixo" onclick="setLanceTipo('fixo')" class="p-5 rounded-2xl border-2 border-amber-500 bg-amber-600/5 cursor-pointer transition-all">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 id="lance-fixo-title" class="font-black text-white text-base">Lance Fixo 20%</h3>
+                                <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest mt-0.5">Sem tirar do bolso</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-black text-white bg-amber-600 uppercase tracking-widest shrink-0">100% Embutido</span>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="text-xl font-black text-white mb-1">Nível 3: Ações (Bolsa)</h3>
-                            <p class="text-zinc-600 italic text-sm mb-2">"Sócio de Gigantes"</p>
-                            <p class="text-sm text-zinc-500 leading-relaxed">
-                                Você vira sócio de empresas (Vale, Petrobras, Apple). Se a empresa cresce, você cresce. O risco é maior porque o preço muda todo dia, mas o potencial de lucro no longo prazo é enorme.
-                            </p>
+                        <p id="lance-fixo-desc" class="text-zinc-400 text-xs leading-relaxed mb-3">Você oferta exatamente 20% do saldo devedor. Não precisa tirar dinheiro do bolso — o lance é descontado da própria carta.</p>
+                        <div class="space-y-1.5">
+                            <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full bg-amber-600 flex items-center justify-center shrink-0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span class="text-zinc-300 text-xs">100% do lance pago com a própria carta (Embutido)</span></div>
+                            <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full bg-amber-600 flex items-center justify-center shrink-0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span class="text-zinc-300 text-xs">Ideal para antecipar sem capital inicial</span></div>
                         </div>
                     </div>
-
-                    <!-- NÍVEL 4 -->
-                    <div class="bg-zinc-900 border border-amber-600/30 p-6 rounded-2xl flex flex-col md:flex-row items-center gap-6 hover:border-amber-600/50 transition-all">
-                        <div class="w-14 h-14 bg-amber-600/20 text-amber-500 rounded-xl flex items-center justify-center shrink-0">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.767 19.089c4.924.868 6.14-6.025 1.216-6.894m-1.216 6.894L5.86 18.047m5.908 1.042-.347 1.97m1.563-8.864c4.924.869 6.14-6.025 1.215-6.893m-1.215 6.893-3.94-.694m5.155-6.2L8.29 4.26m5.908 1.042.348-1.97M7.48 20.364l3.126-17.727"/></svg>
+                    <div id="lance-card-40" onclick="setLanceTipo('40')" class="p-5 rounded-2xl border-2 border-zinc-800 bg-zinc-900 cursor-pointer transition-all hover:border-purple-500/50">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-black text-white text-base">Lance Fixo 40%</h3>
+                                <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest mt-0.5">Metade embutido, metade seu</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-black text-white bg-purple-600 uppercase tracking-widest shrink-0">Misto</span>
                         </div>
-                        <div class="flex-1">
-                            <h3 class="text-xl font-black text-white mb-1">Nível 4: Criptoativos</h3>
-                            <p class="text-zinc-600 italic text-sm mb-2">"O Ouro Digital"</p>
-                            <p class="text-sm text-zinc-500 leading-relaxed">
-                                Bitcoin e afins. Não dependem de governos ou bancos. São extremamente voláteis (sobem e descem muito rápido). É o "tempero" da carteira para quem quer retornos explosivos.
-                            </p>
+                        <p class="text-zinc-400 text-xs leading-relaxed mb-3">Lance forte de 40% do saldo devedor. Pagamento dividido: metade descontado da carta, metade você paga com recurso próprio.</p>
+                        <div class="space-y-1.5">
+                            <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full bg-purple-600 flex items-center justify-center shrink-0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span class="text-zinc-300 text-xs">20% embutido (carta) + 20% recurso próprio</span></div>
+                            <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full bg-purple-600 flex items-center justify-center shrink-0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span class="text-zinc-300 text-xs">Lance mais competitivo para contemplação rápida</span></div>
+                        </div>
+                    </div>
+                    <div id="lance-card-livre" onclick="setLanceTipo('livre')" class="p-5 rounded-2xl border-2 border-zinc-800 bg-zinc-900 cursor-pointer transition-all hover:border-emerald-500/50">
+                        <div class="flex items-start justify-between mb-3">
+                            <div>
+                                <h3 class="font-black text-white text-base">Lance Livre</h3>
+                                <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest mt-0.5">Você define o percentual</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-black text-white bg-emerald-600 uppercase tracking-widest shrink-0">Personalizado</span>
+                        </div>
+                        <p class="text-zinc-400 text-xs leading-relaxed mb-3">Oferte qualquer percentual. Você controla quanto é embutido e quanto sai do bolso — máxima flexibilidade.</p>
+                        <div class="space-y-1.5">
+                            <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full bg-emerald-600 flex items-center justify-center shrink-0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span class="text-zinc-300 text-xs">Defina o total e a parte embutida livremente</span></div>
+                            <div class="flex items-center gap-2"><div class="w-4 h-4 rounded-full bg-emerald-600 flex items-center justify-center shrink-0"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span class="text-zinc-300 text-xs">Ideal para quem tem parte do valor em caixa</span></div>
+                        </div>
+                        <div id="lance-livre-sliders" class="hidden mt-4 pt-4 border-t border-zinc-700 space-y-4">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2"><label class="text-[10px] font-black text-zinc-500 uppercase tracking-widest">Percentual Total do Lance</label><span id="lance-livre-total-label" class="text-emerald-400 font-black text-sm">50%</span></div>
+                                <input type="range" id="lance-livre-total" min="1" max="100" value="50" oninput="updateLanceLivre()" class="w-full accent-emerald-500">
+                            </div>
+                            <div>
+                                <div class="flex justify-between items-baseline mb-2"><label class="text-[10px] font-black text-zinc-500 uppercase tracking-widest">Percentual Embutido</label><span id="lance-livre-embutido-label" class="text-emerald-400 font-black text-sm">30%</span></div>
+                                <input type="range" id="lance-livre-embutido" min="0" max="50" value="30" oninput="updateLanceLivre()" class="w-full accent-emerald-500">
+                                <p class="text-[10px] text-zinc-600 mt-1">Pode embutir até o limite do lance total.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </section>
-
-            <!-- SEÇÃO 3: A REGRA DE OURO -->
-            <section class="mb-24 p-10 rounded-3xl bg-gradient-to-br from-emerald-600/10 to-blue-600/10 border border-zinc-800">
-                <div class="text-center max-w-2xl mx-auto">
-                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="mx-auto mb-6"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-                    <h2 class="text-3xl font-black text-white mb-6 leading-tight">A Regra que Ninguém te Conta</h2>
-                    <p class="text-lg text-zinc-400 italic mb-8">
-                        "Quanto maior o potencial de ganho, maior o risco de oscilação. Não existe mágica, existe <strong class="text-white">estratégia</strong>."
-                    </p>
-                    <div class="grid grid-cols-2 gap-4 text-sm font-black uppercase tracking-wider">
-                        <div class="p-4 bg-zinc-900 rounded-xl border border-zinc-800">Mais Risco = Mais Retorno</div>
-                        <div class="p-4 bg-zinc-900 rounded-xl border border-zinc-800">Mais Tempo = Mais Segurança</div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- SEÇÃO 4: INTERAÇÃO -->
-            <section class="mb-24">
-                <div class="bg-zinc-900 border-2 border-emerald-600/30 p-10 rounded-3xl">
-                    <h3 class="text-2xl font-black text-white mb-8 text-center">Descubra seu Perfil</h3>
-                    <div class="space-y-8">
+                <div class="lg:col-span-5">
+                    <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 lg:sticky lg:top-24 space-y-5">
+                        <p class="text-[11px] font-black text-zinc-500 uppercase tracking-widest">2. Configure os valores</p>
                         <div>
-                            <div class="flex justify-between mb-4">
-                                <span class="text-sm font-bold text-zinc-500 uppercase tracking-widest">Qual seu apetite ao risco?</span>
-                                <span id="perfil-label" class="text-emerald-400 font-black uppercase">Conservador</span>
+                            <label class="text-[10px] font-black text-zinc-500 uppercase tracking-widest mb-2 block">Modalidade</label>
+                            <div class="grid grid-cols-2 gap-2 p-1 bg-zinc-800 rounded-xl">
+                                <button id="lance-cat-imovel" onclick="setLanceCategoria('imovel')" class="py-2.5 px-2 text-xs font-black rounded-lg uppercase bg-red-600 text-white transition-all">🏠 Imóvel</button>
+                                <button id="lance-cat-veiculo" onclick="setLanceCategoria('veiculo')" class="py-2.5 px-2 text-xs font-black rounded-lg uppercase bg-transparent text-zinc-500 transition-all">🚗 Veículo</button>
                             </div>
-                            <input type="range" id="risk-slider" min="1" max="4" step="1" value="1" class="w-full h-3 bg-zinc-800 rounded-lg appearance-none cursor-pointer accent-emerald-500">
+                            <div class="mt-2 flex items-center justify-center gap-1.5">
+                                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#52525b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                <span id="lance-prazo-label" class="text-[10px] text-zinc-600 font-bold uppercase tracking-widest">Prazo padrão: 220 meses</span>
+                            </div>
                         </div>
-                        
-                        <div id="perfil-info" class="p-8 bg-emerald-600/10 rounded-2xl border border-emerald-600/30 text-center transition-all">
-                            <p class="text-lg text-white font-bold mb-2">Foco em Segurança</p>
-                            <p class="text-sm text-zinc-500">Recomendamos 100% em CDI e Tesouro Selic. Seu patrimônio cresce devagar, mas você dorme tranquilo.</p>
+                        <div>
+                            <div class="flex justify-between items-baseline mb-2"><label class="text-[10px] font-black text-zinc-500 uppercase tracking-widest">Valor da Carta</label><span id="lance-credito-label" class="text-red-500 font-black text-sm">R$ 100.000</span></div>
+                            <input type="range" id="lance-credito" min="30000" max="1000000" step="5000" value="100000" oninput="calcLance()">
+                        </div>
+                        <div class="border-t border-zinc-800"></div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center"><span class="text-zinc-500 text-xs font-bold uppercase tracking-widest">Saldo devedor</span><span id="lance-res-saldo" class="text-zinc-300 text-sm font-black">—</span></div>
+                            <div class="flex justify-between items-center"><span class="text-zinc-500 text-xs font-bold uppercase tracking-widest">Total do lance</span><span id="lance-res-total" class="text-white text-sm font-black">—</span></div>
+                            <div class="flex justify-between items-center p-3 bg-zinc-800/50 rounded-xl border border-zinc-700">
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-amber-500"></div><span class="text-zinc-400 text-xs font-bold">Descontado da carta</span></div>
+                                <span id="lance-res-embutido" class="text-amber-400 text-sm font-black">—</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-zinc-800/50 rounded-xl border border-zinc-700">
+                                <div class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-orange-500"></div><span class="text-zinc-400 text-xs font-bold">Recurso próprio (boleto)</span></div>
+                                <span id="lance-res-proprio" class="text-orange-400 text-sm font-black">—</span>
+                            </div>
+                        </div>
+                        <div class="bg-zinc-950 border border-red-600/30 rounded-2xl p-5 text-center">
+                            <p class="text-[10px] font-black text-zinc-500 uppercase tracking-widest mb-2">Crédito Final a Receber</p>
+                            <p id="lance-res-credito-final" class="text-3xl font-black text-white mb-2">—</p>
+                            <p id="lance-res-obs" class="text-[10px] text-zinc-600 bg-zinc-900 px-3 py-1.5 rounded-lg">Após dedução do lance embutido</p>
                         </div>
                     </div>
                 </div>
-            </section>
-
-            <!-- SEÇÃO 5: CTA -->
-            <section class="mb-16">
-                <div class="p-12 rounded-3xl bg-gradient-to-br from-emerald-600/10 to-blue-600/10 border-2 border-emerald-600/30 relative overflow-hidden group">
-                    <div class="absolute -right-10 -bottom-10 opacity-5 group-hover:scale-110 transition-transform duration-700">
-                        <svg width="192" height="192" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    </div>
-                    
-                    <div class="relative z-10 text-center md:text-left">
-                        <span class="bg-emerald-600 text-black px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-widest mb-6 inline-block">O Atalho Inteligente</span>
-                        <h2 class="text-3xl md:text-5xl font-black text-white mb-6 leading-tight tracking-tighter">
-                            Rendimento <span class="text-emerald-400 italic">Agressivo</span>,<br>Risco de Renda <span class="text-blue-400 italic">Fixa</span>.
-                        </h2>
-                        <p class="text-lg text-zinc-400 leading-relaxed mb-8 max-w-xl">
-                            Existe uma forma de ganhar como um investidor arrojado utilizando a segurança do consórcio imobiliário. Através da <strong class="text-white">alavancagem</strong>, você lucra sobre o valor total do bem pagando apenas parcelas reduzidas.
-                        </p>
-                        <div class="flex flex-col md:flex-row gap-4 items-center">
-                            <button onclick="switchTab('venda')" class="w-full md:w-auto bg-white text-black px-8 py-4 rounded-2xl font-black uppercase tracking-tighter hover:bg-emerald-400 transition-all flex items-center justify-center gap-2">
-                                Conhecer a Estratégia 
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-                            </button>
-                            <div class="flex items-center gap-2 text-emerald-400 text-xs font-bold uppercase tracking-widest">
-                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-                                Patrimônio 100% Blindado
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            </div>
         </div>
     </div>
 
@@ -289,8 +703,13 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                 <label class="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Cota (Crédito)</label>
                                 <span id="v-label-credito" class="text-red-500 font-black text-base">R$ 100.000</span>
                             </div>
-                            <input type="range" id="v-input-credito" min="80000" max="1000000" step="20000" value="100000">
+                            <input type="range" id="v-input-credito" min="80000" max="1000000" step="20000" value="100000" oninput="syncFromVenda(); calculateVenda()">
                         </div>
+
+                        <button onclick="findVendaBreakEven()" class="w-full py-2.5 bg-zinc-800 hover:bg-amber-600/20 text-amber-400 hover:text-amber-300 text-[10px] font-black rounded-xl border border-amber-600/30 hover:border-amber-500 flex items-center justify-center gap-2 uppercase tracking-widest transition-all">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                            Buscar Último Mês Lucrativo
+                        </button>
 
                         <div class="flex items-center justify-between p-4 bg-zinc-800/50 rounded-xl border border-zinc-700">
                             <div>
@@ -298,7 +717,7 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                 <span class="text-[10px] text-zinc-500 font-medium">50% Fundo Comum</span>
                             </div>
                             <label class="relative inline-flex items-center cursor-pointer">
-                                <input type="checkbox" id="v-toggle-reduzida" class="sr-only peer">
+                                <input type="checkbox" id="v-toggle-reduzida" class="sr-only peer" onchange="syncFromVenda()">
                                 <div class="w-11 h-6 bg-zinc-700 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-red-600"></div>
                             </label>
                         </div>
@@ -318,7 +737,7 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                             <div class="flex justify-between items-baseline mb-2">
                                 <label class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 flex items-center gap-1">
                                     <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#D03025" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-                                    Mês da Venda
+                                    Mês da Contemplação
                                 </label>
                                 <span id="v-label-mes" class="text-red-500 font-black text-base">1º mês</span>
                             </div>
@@ -486,8 +905,8 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
     <!-- ========== ABA 2: INVESTIMENTO ADEMICON ========== -->
     <div id="content-rendendo" class="tab-content hidden">
         <div class="mb-8">
-            <h1 class="text-3xl sm:text-4xl font-black tracking-tight">Simulador de Investimento Ademicon</h1>
-            <p class="text-zinc-600 text-sm mt-1">Comparativo de Investimento — Ademicon vs Mercado vs Cliente</p>
+            <h1 class="text-3xl sm:text-4xl font-black tracking-tight">Simulador de Aplicação Ademicon</h1>
+            <p class="text-zinc-600 text-sm mt-1">Comparativo de Aplicação — Ademicon vs Mercado vs Cliente</p>
         </div>
 
         <!-- Menu Informativo -->
@@ -536,7 +955,7 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                 <label class="text-[10px] font-bold uppercase tracking-widest text-zinc-500">Valor da Cota</label>
                                 <span id="r-label-credito" class="text-red-500 font-black text-base">R$ 100.000</span>
                             </div>
-                            <input type="range" id="r-input-credito" min="80000" max="1000000" step="20000" value="100000">
+                            <input type="range" id="r-input-credito" min="80000" max="1000000" step="20000" value="100000" oninput="syncFromRendendo(); calculateRendendo()">
                         </div>
 
                         <div class="flex items-center justify-between p-4 bg-zinc-800/50 rounded-xl border border-zinc-700">
@@ -545,7 +964,7 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                 <span class="text-[10px] text-zinc-500 font-medium">50% FC até contemplar</span>
                             </div>
                             <label class="relative inline-flex items-center cursor-pointer">
-                                <input type="checkbox" id="r-toggle-reduzida" class="sr-only peer" checked>
+                                <input type="checkbox" id="r-toggle-reduzida" class="sr-only peer" checked onchange="syncFromRendendo()">
                                 <div class="w-11 h-6 bg-zinc-700 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-red-600"></div>
                             </label>
                         </div>
@@ -808,9 +1227,9 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                         <span class="tooltip-content">Valor da carta de crédito do primeiro imóvel</span>
                                     </span>
                                 </label>
-                                <span id="a-label-credito" class="text-red-500 font-black text-base">R$ 500.000</span>
+                                <span id="a-label-credito" class="text-red-500 font-black text-base">R$ 100.000</span>
                             </div>
-                            <input type="range" id="a-input-credito" min="100000" max="1000000" step="50000" value="500000">
+                            <input type="range" id="a-input-credito" min="80000" max="1000000" step="20000" value="100000" oninput="syncFromAposentadoria(); calculateAposentadoria()">
                         </div>
 
                         <div>
@@ -844,8 +1263,8 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                 </label>
                                 <span id="a-label-yield" class="text-emerald-400 font-black text-base">0.6%</span>
                             </div>
-                            <input type="range" id="a-input-yield" min="0.3" max="1.2" step="0.05" value="0.6" class="accent-emerald">
-                            <p class="text-[9px] text-emerald-500 font-bold mt-2 text-center italic">Mercado: 0.4% a 0.8% a.m.</p>
+                            <input type="range" id="a-input-yield" min="0.3" max="2.0" step="0.05" value="0.6" class="accent-emerald">
+                            <p class="text-[9px] text-emerald-500 font-bold mt-2 text-center italic">Mercado: 0.4% a 2.0% a.m.</p>
                         </div>
 
                         <div class="flex items-center justify-between p-4 bg-zinc-800/50 rounded-xl border border-zinc-700">
@@ -854,7 +1273,7 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                 <span class="text-[10px] text-zinc-500 font-medium">50% FC + Taxa ADM</span>
                             </div>
                             <label class="relative inline-flex items-center cursor-pointer">
-                                <input type="checkbox" id="a-toggle-reduzida" class="sr-only peer">
+                                <input type="checkbox" id="a-toggle-reduzida" class="sr-only peer" onchange="syncFromAposentadoria()">
                                 <div class="w-11 h-6 bg-zinc-700 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-red-600"></div>
                             </label>
                         </div>
@@ -865,7 +1284,7 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                                 <span class="block text-[9px] text-zinc-600 italic">Reduz saldo e parcela</span>
                             </div>
                             <label class="relative inline-flex items-center cursor-pointer">
-                                <input type="checkbox" id="a-toggle-lance" class="sr-only peer">
+                                <input type="checkbox" id="a-toggle-lance" class="sr-only peer" onchange="syncFromAposentadoria()">
                                 <div class="w-11 h-6 bg-zinc-700 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-red-600"></div>
                             </label>
                         </div>
@@ -1036,14 +1455,14 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                             <div class="flex justify-between items-baseline mb-2">
                                 <label class="text-[10px] font-bold uppercase tracking-widest text-zinc-500">
                                     <span class="tooltip-wrapper">
-                                        Crédito Desejado
+                                        Crédito da Carta
                                         <span class="tooltip-icon">?</span>
-                                        <span class="tooltip-content">Valor da carta de crédito para análise de poder de compra</span>
+                                        <span class="tooltip-content">Carta de crédito de R$ 100.000 para análise de blindagem de renda</span>
                                     </span>
                                 </label>
-                                <span id="p-label-credito" class="text-red-500 font-black text-base">R$ 500.000</span>
+                                <span id="p-label-credito" class="text-red-500 font-black text-base">R$ 100.000</span>
                             </div>
-                            <input type="range" id="p-input-credito" min="100000" max="1000000" step="50000" value="500000">
+                            <input type="hidden" id="p-input-credito" value="100000">
                         </div>
 
                         <div class="p-4 bg-blue-600/10 rounded-2xl border border-blue-600/30">
@@ -1081,7 +1500,7 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
                         <div>
                             <h4 class="text-[10px] font-black text-amber-400 uppercase tracking-widest mb-2">Análise de Crescimento Relativo</h4>
                             <p class="text-[11px] leading-relaxed text-zinc-400 italic">
-                                No gráfico, normalizamos ambos os valores para começar no mesmo ponto. Se a linha laranja (Salário) sobe mais que a azul, significa que o imóvel ficou "mais barato" proporcionalmente à sua renda.
+                                A tabela mostra como a parcela, o salário mínimo e o crédito evoluem ao longo dos anos. Se a renda cresce mais que a parcela, o imóvel fica "mais barato" proporcionalmente à sua renda.
                             </p>
                         </div>
                     </div>
@@ -1167,212 +1586,6 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
         </div>
     </div>
 
-    <!-- ========== ABA 6: PANORAMA COMPLETO ========== -->
-    <div id="content-panorama" class="tab-content hidden">
-        <div class="mb-8">
-            <h1 class="text-3xl sm:text-4xl font-black tracking-tight">Panorama Completo</h1>
-            <p class="text-zinc-600 text-sm mt-1">Visão 360° — Comparativo de Todas as Estratégias</p>
-        </div>
-
-        <!-- Menu Informativo -->
-        <button onclick="toggleInfo('panorama')" class="mb-6 w-full text-left px-4 py-3 bg-zinc-900/50 border border-zinc-800/50 rounded-xl hover:border-cyan-600/30 transition-all flex items-center justify-between group">
-            <span class="text-xs text-zinc-500 group-hover:text-zinc-400 flex items-center gap-2">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
-                Qual o impacto total da contemplação?
-            </span>
-            <svg id="panorama-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-zinc-600 transition-transform"><polyline points="6 9 12 15 18 9"/></svg>
-        </button>
-        <div id="panorama-info" class="hidden mb-6 px-4 py-3 bg-zinc-900/30 border border-zinc-800/30 rounded-xl">
-            <p class="text-xs text-zinc-500 leading-relaxed">Veja o impacto completo da contemplação em todas as estratégias simultaneamente. Compare lucro de venda, rendimento de investimento, renda passiva de aluguel e proteção contra inflação — tudo em um só lugar.</p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-            <!-- Controles Panorama -->
-            <div class="lg:col-span-4 space-y-6">
-                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 lg:sticky lg:top-24">
-                    <div class="flex items-center gap-3 mb-6 pb-4 border-b border-zinc-800">
-                        <div class="bg-cyan-600/20 p-2 rounded-lg">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-                        </div>
-                        <h2 class="text-base font-black text-white">Configuração</h2>
-                        <button onclick="resetPanorama()" class="ml-auto text-[9px] font-black text-zinc-500 hover:text-cyan-500 flex items-center gap-1 uppercase tracking-wider transition-colors">
-                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
-                            Reset
-                        </button>
-                    </div>
-
-                    <!-- Crédito -->
-                    <div class="mb-6">
-                        <label class="text-[11px] font-bold uppercase tracking-widest text-zinc-500 block mb-3">Valor do Crédito</label>
-                        <input type="number" id="pan-input-credito" min="80000" max="5000000" step="10000" value="500000" class="w-full bg-zinc-800 border border-zinc-700 rounded-lg px-4 py-3 text-white font-mono text-lg focus:outline-none focus:border-cyan-600 transition-colors">
-                        <div class="mt-2 text-right">
-                            <span id="pan-display-credito" class="text-xl font-black text-cyan-400">R$ 500.000</span>
-                        </div>
-                    </div>
-
-                    <!-- Mês -->
-                    <div class="mb-6">
-                        <label class="text-[11px] font-bold uppercase tracking-widest text-zinc-500 block mb-3">Mês de Contemplação</label>
-                        <input type="range" id="pan-input-mes" min="1" max="220" value="1" class="w-full accent-cyan-600">
-                        <div class="flex justify-between items-center mt-2">
-                            <span class="text-xs text-zinc-600">1</span>
-                            <span id="pan-display-mes" class="text-xl font-black text-cyan-400">1º</span>
-                            <span class="text-xs text-zinc-600">220</span>
-                        </div>
-                    </div>
-
-                    <!-- Lance 25% -->
-                    <div class="mb-6">
-                        <label class="text-[11px] font-bold uppercase tracking-widest text-zinc-500 block mb-3">Lance Fixo 25%</label>
-                        <label class="relative inline-flex items-center cursor-pointer">
-                            <input type="checkbox" id="pan-toggle-lance" class="sr-only peer">
-                            <div class="w-14 h-7 bg-zinc-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-cyan-600"></div>
-                            <span class="ml-3 text-sm font-medium text-zinc-400"><span id="pan-text-lance">Não</span></span>
-                        </label>
-                    </div>
-
-                    <!-- Parcela Reduzida -->
-                    <div class="mb-6">
-                        <label class="text-[11px] font-bold uppercase tracking-widest text-zinc-500 block mb-3">Parcela Reduzida</label>
-                        <label class="relative inline-flex items-center cursor-pointer">
-                            <input type="checkbox" id="pan-toggle-reduzida" checked class="sr-only peer">
-                            <div class="w-14 h-7 bg-zinc-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-6 after:w-6 after:transition-all peer-checked:bg-cyan-600"></div>
-                            <span class="ml-3 text-sm font-medium text-zinc-400"><span id="pan-text-reduzida">Sim</span></span>
-                        </label>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Dashboard Panorama -->
-            <div class="lg:col-span-8 space-y-6">
-                
-                <!-- 4 Cards Grandes -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
-                    <!-- Card 1: Venda -->
-                    <div class="bg-gradient-to-br from-red-950/50 to-zinc-900 border-2 border-red-800/50 rounded-2xl p-6 relative overflow-hidden">
-                        <div class="absolute top-0 right-0 w-32 h-32 bg-red-600/10 rounded-full blur-3xl"></div>
-                        <div class="relative">
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="bg-red-600/20 p-3 rounded-xl">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7L13.5 15.5 8.5 10.5 2 17M16 7h6v6"/></svg>
-                                </div>
-                                <div>
-                                    <h3 class="text-red-400 font-black text-xs uppercase tracking-wider">Venda da Carta</h3>
-                                    <p class="text-zinc-600 text-[10px]">Lucro Imediato</p>
-                                </div>
-                            </div>
-                            <div class="space-y-3">
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">Lucro Líquido</p>
-                                    <p id="pan-venda-lucro" class="text-2xl font-black text-white">--</p>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">ROI</p>
-                                    <p id="pan-venda-roi" class="text-xl font-bold text-red-400">--%</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 2: Investimento -->
-                    <div class="bg-gradient-to-br from-amber-950/50 to-zinc-900 border-2 border-amber-800/50 rounded-2xl p-6 relative overflow-hidden">
-                        <div class="absolute top-0 right-0 w-32 h-32 bg-amber-600/10 rounded-full blur-3xl"></div>
-                        <div class="relative">
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="bg-amber-600/20 p-3 rounded-xl">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                                </div>
-                                <div>
-                                    <h3 class="text-amber-400 font-black text-xs uppercase tracking-wider">Investimento</h3>
-                                    <p class="text-zinc-600 text-[10px]">Patrimônio Acumulado</p>
-                                </div>
-                            </div>
-                            <div class="space-y-3">
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">Patrimônio Final</p>
-                                    <p id="pan-invest-patrimonio" class="text-2xl font-black text-white">--</p>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">Rentabilidade</p>
-                                    <p id="pan-invest-rent" class="text-xl font-bold text-amber-400">--% a.a.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 3: Aposentadoria -->
-                    <div class="bg-gradient-to-br from-blue-950/50 to-zinc-900 border-2 border-blue-800/50 rounded-2xl p-6 relative overflow-hidden">
-                        <div class="absolute top-0 right-0 w-32 h-32 bg-blue-600/10 rounded-full blur-3xl"></div>
-                        <div class="relative">
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="bg-blue-600/20 p-3 rounded-xl">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                                </div>
-                                <div>
-                                    <h3 class="text-blue-400 font-black text-xs uppercase tracking-wider">Aposentadoria</h3>
-                                    <p class="text-zinc-600 text-[10px]">Renda Passiva Mensal</p>
-                                </div>
-                            </div>
-                            <div class="space-y-3">
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">Aluguel Mensal</p>
-                                    <p id="pan-apos-aluguel" class="text-2xl font-black text-white">--</p>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">Sobra Mensal</p>
-                                    <p id="pan-apos-sobra" class="text-xl font-bold text-blue-400">--</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 4: Blindagem -->
-                    <div class="bg-gradient-to-br from-purple-950/50 to-zinc-900 border-2 border-purple-800/50 rounded-2xl p-6 relative overflow-hidden">
-                        <div class="absolute top-0 right-0 w-32 h-32 bg-purple-600/10 rounded-full blur-3xl"></div>
-                        <div class="relative">
-                            <div class="flex items-center gap-3 mb-4">
-                                <div class="bg-purple-600/20 p-3 rounded-xl">
-                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                                </div>
-                                <div>
-                                    <h3 class="text-purple-400 font-black text-xs uppercase tracking-wider">Blindagem</h3>
-                                    <p class="text-zinc-600 text-[10px]">Proteção Inflação</p>
-                                </div>
-                            </div>
-                            <div class="space-y-3">
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">Peso da Parcela</p>
-                                    <p id="pan-blind-peso" class="text-2xl font-black text-white">--%</p>
-                                </div>
-                                <div>
-                                    <p class="text-[10px] text-zinc-500 uppercase tracking-wide mb-1">Tendência</p>
-                                    <p id="pan-blind-tendencia" class="text-xl font-bold text-purple-400">--</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Gráfico Comparativo -->
-                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6">
-                    <h3 class="text-white font-black text-lg mb-4 flex items-center gap-3">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
-                        Comparativo de Estratégias
-                    </h3>
-                    <canvas id="panoramaChart" height="300"></canvas>
-                </div>
-
-                <!-- Insight Final -->
-                <div class="bg-cyan-600 border border-cyan-500 rounded-2xl p-6 text-center">
-                    <p class="text-sm font-medium leading-relaxed text-white italic">
-                        "Cada estratégia tem seu momento ideal. O Panorama Completo mostra que você pode combinar múltiplas abordagens para maximizar resultados em diferentes horizontes de tempo."
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-
 </main>
 
 <footer class="text-center text-zinc-800 text-[9px] pb-10 font-bold uppercase tracking-[0.25em]">
@@ -1381,11 +1594,156 @@ input[type="range"].accent-gray::-moz-range-thumb{background:#71717a;box-shadow:
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script>
+// ===== MODAIS DE MODALIDADE =====
+function abrirModal(tipo) {
+    document.getElementById('modal-overlay').classList.remove('hidden');
+    document.getElementById('modal-' + tipo).classList.remove('hidden');
+    document.body.style.overflow = 'hidden';
+}
+
+function fecharModal() {
+    ['imovel', 'veiculo', 'servico', 'bens'].forEach(t => {
+        document.getElementById('modal-' + t).classList.add('hidden');
+    });
+    document.getElementById('modal-overlay').classList.add('hidden');
+    document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') fecharModal();
+});
+
 // ===== SISTEMA DE ABAS =====
 let activeTab = 'home';
+let _syncing = false; // flag para evitar loop de sync
+
+// ===== SINCRONIZAÇÃO ENTRE ABAS =====
+// Campos sincronizados: Valor da Cota, Modalidade, Parcela Reduzida
+// Quando qualquer um muda, propaga para os outros sem recalcular em loop
+
+function syncFromVenda() {
+    if (_syncing) return;
+    _syncing = true;
+    const credito = parseInt(document.getElementById('v-input-credito').value);
+    const reduzida = document.getElementById('v-toggle-reduzida').checked;
+    const modalidade = modalidadeVenda;
+    _applySync(credito, reduzida, modalidade, 'venda');
+    _syncing = false;
+}
+
+function syncFromRendendo() {
+    if (_syncing) return;
+    _syncing = true;
+    const credito = parseInt(document.getElementById('r-input-credito').value);
+    const reduzida = document.getElementById('r-toggle-reduzida').checked;
+    const modalidade = modalidadeRendendo;
+    _applySync(credito, reduzida, modalidade, 'rendendo');
+    _syncing = false;
+}
+
+function syncFromAposentadoria() {
+    if (_syncing) return;
+    _syncing = true;
+    const credito = parseInt(document.getElementById('a-input-credito').value);
+    const reduzida = document.getElementById('a-toggle-reduzida').checked;
+    const modalidade = document.getElementById('a-toggle-lance').checked ? 'lance' : 'sorteio';
+    _applySync(credito, reduzida, modalidade, 'aposentadoria');
+    _syncing = false;
+}
+
+function _applySync(credito, reduzida, modalidade, origem) {
+    // -- VENDA --
+    if (origem !== 'venda') {
+        document.getElementById('v-input-credito').value = credito;
+        document.getElementById('v-label-credito').innerText = fmtShort(credito);
+        document.getElementById('v-toggle-reduzida').checked = reduzida;
+        if (modalidade !== modalidadeVenda) {
+            // Atualiza botões sem re-sincronizar
+            modalidadeVenda = modalidade;
+            const badge = document.getElementById('v-badge-modalidade');
+            const sub = document.getElementById('v-sub-venda-card');
+            if (modalidade === 'sorteio') {
+                document.getElementById('v-btn-sorteio').className = 'toggle-btn py-3 px-2 text-xs font-black rounded-lg uppercase bg-red-600 text-white';
+                document.getElementById('v-btn-lance').className = 'toggle-btn py-3 px-2 text-[10px] font-black rounded-lg uppercase bg-transparent text-zinc-500';
+                if (badge) { badge.innerText = 'SORTEIO'; badge.className = 'px-4 py-1 bg-red-600 text-white rounded-full text-[10px] font-black uppercase tracking-widest'; }
+                if (sub) sub.innerText = 'Crédito Integral';
+            } else {
+                document.getElementById('v-btn-lance').className = 'toggle-btn py-3 px-2 text-[10px] font-black rounded-lg uppercase bg-amber-500 text-white';
+                document.getElementById('v-btn-sorteio').className = 'toggle-btn py-3 px-2 text-xs font-black rounded-lg uppercase bg-transparent text-zinc-500';
+                if (badge) { badge.innerText = 'LANCE 25%'; badge.className = 'px-4 py-1 bg-amber-500 text-white rounded-full text-[10px] font-black uppercase tracking-widest'; }
+                if (sub) sub.innerText = 'Crédito Líquido (c/ Lance)';
+            }
+        }
+    }
+
+    // -- APLICAÇÃO (rendendo) --
+    if (origem !== 'rendendo') {
+        document.getElementById('r-input-credito').value = credito;
+        document.getElementById('r-label-credito').innerText = fmtShort(credito);
+        document.getElementById('r-toggle-reduzida').checked = reduzida;
+        if (modalidade !== modalidadeRendendo) {
+            modalidadeRendendo = modalidade;
+            const badge = document.getElementById('r-badge-modalidade');
+            if (modalidade === 'sorteio') {
+                document.getElementById('r-btn-sorteio').className = 'toggle-btn py-3 px-2 text-xs font-black rounded-lg uppercase bg-red-600 text-white';
+                document.getElementById('r-btn-lance').className = 'toggle-btn py-3 px-2 text-[10px] font-black rounded-lg uppercase bg-transparent text-zinc-500';
+                if (badge) { badge.innerText = 'SORTEIO'; badge.className = 'px-4 py-1 bg-red-600 text-white rounded-full text-[10px] font-black uppercase tracking-widest'; }
+            } else {
+                document.getElementById('r-btn-lance').className = 'toggle-btn py-3 px-2 text-[10px] font-black rounded-lg uppercase bg-amber-500 text-white';
+                document.getElementById('r-btn-sorteio').className = 'toggle-btn py-3 px-2 text-xs font-black rounded-lg uppercase bg-transparent text-zinc-500';
+                if (badge) { badge.innerText = 'LANCE 25%'; badge.className = 'px-4 py-1 bg-amber-500 text-white rounded-full text-[10px] font-black uppercase tracking-widest'; }
+            }
+        }
+    }
+
+    // -- APOSENTADORIA --
+    if (origem !== 'aposentadoria') {
+        document.getElementById('a-input-credito').value = credito;
+        if (document.getElementById('a-label-credito')) document.getElementById('a-label-credito').innerText = fmtShort(credito);
+        document.getElementById('a-toggle-reduzida').checked = reduzida;
+        document.getElementById('a-toggle-lance').checked = (modalidade === 'lance');
+    }
+}
+
+function toggleMobileMenu() {
+    const menu = document.getElementById('mobile-menu');
+    const icon = document.getElementById('hamburger-icon');
+    const isOpen = !menu.classList.contains('hidden');
+    if (isOpen) {
+        menu.classList.add('hidden');
+        icon.innerHTML = '<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>';
+    } else {
+        menu.classList.remove('hidden');
+        icon.innerHTML = '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>';
+    }
+}
 
 function switchTab(tab) {
     activeTab = tab;
+    
+    // Atualiza o label mobile com o nome da aba ativa
+    const labels = {
+        'home': 'Home',
+        'como-funciona': 'Como Funciona',
+        'venda': 'Venda',
+        'aposentadoria': 'Aposentadoria',
+        'rendendo': 'Aplicação',
+        'poder': 'Blindagem'
+    };
+    const labelEl = document.getElementById('mobile-tab-label');
+    if (labelEl) labelEl.innerText = labels[tab] || tab;
+
+    // Atualiza destaque no menu mobile
+    const mobTabs = ['home', 'como-funciona', 'venda', 'aposentadoria', 'rendendo', 'poder'];
+    mobTabs.forEach(t => {
+        const btn = document.getElementById('mob-btn-' + t);
+        if (!btn) return;
+        if (t === tab) {
+            btn.className = 'flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-white text-black';
+        } else {
+            btn.className = 'flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-bold transition-all bg-zinc-800 text-zinc-300 hover:bg-zinc-700';
+        }
+    });
     
     // Atualizar visual dos botões de navegação
     const btnHome = document.getElementById('nav-btn-home');
@@ -1393,53 +1751,71 @@ function switchTab(tab) {
     const btnRendendo = document.getElementById('nav-btn-rendendo');
     const btnAposentadoria = document.getElementById('nav-btn-aposentadoria');
     const btnPoder = document.getElementById('nav-btn-poder');
-    const btnPanorama = document.getElementById('nav-btn-panorama');
     const contentHome = document.getElementById('content-home');
+    const contentComoFunciona = document.getElementById('content-como-funciona');
     const contentVenda = document.getElementById('content-venda');
     const contentRendendo = document.getElementById('content-rendendo');
     const contentAposentadoria = document.getElementById('content-aposentadoria');
     const contentPoder = document.getElementById('content-poder');
-    const contentPanorama = document.getElementById('content-panorama');
     
     // Reset todos botões
     const btnActive = 'flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-white text-black shadow-lg';
     const btnInactive = 'flex items-center gap-2 px-3 sm:px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all bg-transparent border-2 border-zinc-700 text-zinc-400 hover:border-zinc-600 hover:text-zinc-300';
     
-    btnHome.className = btnInactive;
-    btnVenda.className = btnInactive;
-    btnRendendo.className = btnInactive;
-    btnAposentadoria.className = btnInactive;
-    btnPoder.className = btnInactive;
-    btnPanorama.className = btnInactive;
-    contentHome.classList.add('hidden');
-    contentVenda.classList.add('hidden');
-    contentRendendo.classList.add('hidden');
-    contentAposentadoria.classList.add('hidden');
-    contentPoder.classList.add('hidden');
-    contentPanorama.classList.add('hidden');
+    // Reset todos os botões e conteúdos
+    ['home','como-funciona','venda','rendendo','aposentadoria','poder'].forEach(function(t) {
+        var b = document.getElementById('nav-btn-' + t);
+        if (b) b.className = btnInactive;
+    });
+    [contentHome, contentComoFunciona, contentVenda, contentRendendo, contentAposentadoria, contentPoder].forEach(function(el) {
+        if (el) el.classList.add('hidden');
+    });
     
     if (tab === 'home') {
-        btnHome.className = btnActive;
+        document.getElementById('nav-btn-home').className = btnActive;
         contentHome.classList.remove('hidden');
+    } else if (tab === 'como-funciona') {
+        document.getElementById('nav-btn-como-funciona').className = btnActive;
+        if (contentComoFunciona) contentComoFunciona.classList.remove('hidden');
+        // Inicializar simulador de lances
+        if (typeof setLanceTipo === 'function') {
+            setTimeout(function() { setLanceTipo('fixo'); calcLance(); }, 50);
+        }
+        // Iniciar animação
+        if (typeof cfStep !== 'undefined') {
+            cfStep = 0;
+            setTimeout(function() {
+                for (var k = 0; k < 6; k++) {
+                    var p = document.getElementById('cf-p'+k);
+                    if (p) { p.style.opacity = '0'; p.style.transform = 'translate(-50%,-50%) scale(0)'; }
+                }
+                for (var k = 0; k < 6; k++) {
+                    (function(idx) {
+                        setTimeout(function() {
+                            var p = document.getElementById('cf-p'+idx);
+                            if (p) { p.style.transition = 'all .5s ease'; p.style.opacity = '1'; p.style.transform = 'translate(-50%,-50%) scale(1)'; }
+                        }, idx * 120);
+                    })(k);
+                }
+                setTimeout(cfRender, 750);
+            }, 60);
+        }
     } else if (tab === 'venda') {
-        btnVenda.className = btnActive;
+        document.getElementById('nav-btn-venda').className = btnActive;
         contentVenda.classList.remove('hidden');
+        calculateVenda();
     } else if (tab === 'rendendo') {
-        btnRendendo.className = btnActive;
+        document.getElementById('nav-btn-rendendo').className = btnActive;
         contentRendendo.classList.remove('hidden');
         calculateRendendo();
     } else if (tab === 'aposentadoria') {
-        btnAposentadoria.className = btnActive;
+        document.getElementById('nav-btn-aposentadoria').className = btnActive;
         contentAposentadoria.classList.remove('hidden');
         calculateAposentadoria();
     } else if (tab === 'poder') {
-        btnPoder.className = btnActive;
+        document.getElementById('nav-btn-poder').className = btnActive;
         contentPoder.classList.remove('hidden');
         calculatePoder();
-    } else if (tab === 'panorama') {
-        btnPanorama.className = btnActive;
-        contentPanorama.classList.remove('hidden');
-        calculatePanorama();
     }
 }
 
@@ -1472,6 +1848,45 @@ function resetVenda() {
     document.getElementById('v-input-incc').value = 6.1;
     document.getElementById('v-toggle-reduzida').checked = false;
     setModalidadeVenda('sorteio');
+    calculateVenda();
+}
+
+function findVendaBreakEven() {
+    const maxTest = 219;
+    let lastProfitMes = 0;
+    
+    const initialCredito = parseInt(document.getElementById('v-input-credito').value);
+    const useReduzida = document.getElementById('v-toggle-reduzida').checked;
+    const inccRate = parseFloat(document.getElementById('v-input-incc').value) / 100;
+    const taxaRecompra = parseFloat(document.getElementById('v-input-recompra').value) / 100;
+    
+    let cCredito = initialCredito;
+    let cFundo = initialCredito / PRAZO_TOTAL;
+    let cTaxa = (initialCredito * TAXA_ADM_TOTAL) / PRAZO_TOTAL;
+    let invIntegral = 0, invReduzida = 0;
+    
+    for (let mes = 1; mes <= maxTest; mes++) {
+        if (mes > 1 && (mes - 1) % 12 === 0) {
+            cCredito *= (1 + inccRate);
+            cFundo *= (1 + inccRate);
+            cTaxa *= (1 + inccRate);
+        }
+        const pIntegral = cFundo + cTaxa;
+        const pReduzida = (cFundo * 0.5) + cTaxa;
+        invIntegral += pIntegral;
+        invReduzida += pReduzida;
+        
+        const valorLance = LANCE_PARCELAS * pIntegral;
+        const creditoVenda = modalidadeVenda === 'sorteio' ? cCredito : (cCredito - valorLance);
+        const venda = creditoVenda * taxaRecompra;
+        
+        const investidoAtivo = useReduzida ? invReduzida : invIntegral;
+        const lucroAtivo = venda - investidoAtivo;
+        
+        if (lucroAtivo > 0) lastProfitMes = mes;
+    }
+    
+    document.getElementById('v-input-mes').value = lastProfitMes > 0 ? lastProfitMes : 1;
     calculateVenda();
 }
 
@@ -1650,6 +2065,7 @@ function renderTabelaVenda(mesSimulado, useReduzida, taxaRecompra, inccRate, ini
 }
 
 function updateChartVenda(data, selectedMes) {
+    if (typeof Chart === 'undefined') return;
     const ctx = document.getElementById('v-profitChart').getContext('2d');
     if (chartVenda) chartVenda.destroy();
 
@@ -1803,6 +2219,7 @@ function setModalidadeRendendo(m) {
         badge.innerText = 'LANCE 25%';
         badge.className = 'px-4 py-1 bg-amber-500 text-white rounded-full text-[10px] font-black uppercase tracking-widest';
     }
+    syncFromRendendo();
     calculateRendendo();
 }
 
@@ -2055,6 +2472,7 @@ function calculateRendendo() {
 }
 
 function updateChartRendendo(ademicon, cdi, cliente, selectedMes) {
+    if (typeof Chart === 'undefined') return;
     const ctx = document.getElementById('r-evolutionChart').getContext('2d');
     if (chartRendendo) chartRendendo.destroy();
 
@@ -2376,6 +2794,7 @@ function calculatePoder() {
 }
 
 function updateChartPoder(labels, parcelas, salarios) {
+    if (typeof Chart === 'undefined') return;
     const ctx = document.getElementById('p-effortChart').getContext('2d');
     if (chartPoder) chartPoder.destroy();
 
@@ -2553,6 +2972,7 @@ window.addEventListener('load', () => {
     });
     
     calculateVenda();
+    switchTab('home');
 });
 </script>
 
@@ -2637,8 +3057,6 @@ Gostaria de saber mais sobre essa estratégia!`);
         message = encodeURIComponent('Olá Yuri! Me interessei pela estratégia de Aposentadoria Imobiliária (efeito snowball). Podemos conversar?');
     } else if (activeTab === 'poder') {
         message = encodeURIComponent('Olá Yuri! Vi a análise de Blindagem de Renda e quero entender como o consórcio protege meu poder de compra.');
-    } else if (activeTab === 'panorama') {
-        message = encodeURIComponent('Olá Yuri! Vi o Panorama Completo comparando todas as estratégias. Quero entender qual é a melhor para mim!');
     }
     
     whatsappBtn.href = `https://wa.me/${phone}?text=${message}`;
@@ -2650,258 +3068,6 @@ switchTab = function(tab) {
     originalSwitchTab(tab);
     setTimeout(updateWhatsAppLink, 100);
 };
-
-
-// ========== PANORAMA COMPLETO ==========
-let chartPanorama;
-let dadosPanorama = {};
-
-function resetPanorama() {
-    document.getElementById('pan-input-credito').value = 500000;
-    document.getElementById('pan-input-mes').value = 1;
-    document.getElementById('pan-toggle-lance').checked = false;
-    document.getElementById('pan-toggle-reduzida').checked = true;
-    calculatePanorama();
-}
-
-function calculatePanorama() {
-    const credito = parseInt(document.getElementById('pan-input-credito').value);
-    const mes = parseInt(document.getElementById('pan-input-mes').value);
-    const useLance = document.getElementById('pan-toggle-lance').checked;
-    const useReduzida = document.getElementById('pan-toggle-reduzida').checked;
-    
-    // Atualizar displays
-    document.getElementById('pan-display-credito').textContent = fmt(credito);
-    document.getElementById('pan-display-mes').textContent = mes + 'º';
-    document.getElementById('pan-text-lance').textContent = useLance ? 'Sim' : 'Não';
-    document.getElementById('pan-text-reduzida').textContent = useReduzida ? 'Sim' : 'Não';
-    
-    const modalidade = useLance ? 'lance' : 'sorteio';
-    const INCC_ANUAL = 0.061;
-    const taxaInccMes = Math.pow(1 + INCC_ANUAL, mes / 12) - 1;
-    const creditoCorrigido = credito * (1 + taxaInccMes);
-    
-    // ===== VENDA =====
-    const venda = creditoCorrigido * 0.25;
-    let investido = 0;
-    
-    if (modalidade === 'lance') {
-        const lance = creditoCorrigido * 0.25;
-        const parcelasLance = Math.min(mes, LANCE_PARCELAS);
-        const parcelaIntegral = (credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL;
-        const parcelaReduzida = parcelaIntegral * 0.6;
-        
-        if (useReduzida) {
-            const mesesReduzidos = Math.min(mes, 44);
-            const mesesIntegrais = Math.max(0, mes - 44);
-            investido = lance + (parcelaReduzida * mesesReduzidos) + (parcelaIntegral * mesesIntegrais);
-        } else {
-            investido = lance + (parcelaIntegral * mes);
-        }
-    } else {
-        const parcelaIntegral = (credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL;
-        const parcelaReduzida = parcelaIntegral * 0.6;
-        
-        if (useReduzida) {
-            const mesesReduzidos = Math.min(mes, 44);
-            const mesesIntegrais = Math.max(0, mes - 44);
-            investido = (parcelaReduzida * mesesReduzidos) + (parcelaIntegral * mesesIntegrais);
-        } else {
-            investido = parcelaIntegral * mes;
-        }
-    }
-    
-    const lucroVenda = venda - investido;
-    const roiVenda = (lucroVenda / investido) * 100;
-    
-    document.getElementById('pan-venda-lucro').textContent = fmt(lucroVenda);
-    document.getElementById('pan-venda-roi').textContent = roiVenda.toFixed(1) + '%';
-    
-    // ===== INVESTIMENTO =====
-    const rendAdemicon = modalidade === 'lance' ? 0.20 : 0.10;
-    const patrimonioFinal = investido * Math.pow(1 + rendAdemicon, mes / 12);
-    
-    document.getElementById('pan-invest-patrimonio').textContent = fmt(patrimonioFinal);
-    document.getElementById('pan-invest-rent').textContent = (rendAdemicon * 100).toFixed(0) + '% a.a.';
-    
-    // ===== APOSENTADORIA =====
-    const YIELD = 0.05;
-    const aluguel = creditoCorrigido * YIELD;
-    const novaParcela = (creditoCorrigido * TAXA_ADM_TOTAL) / (PRAZO_TOTAL - mes);
-    const sobra = aluguel - novaParcela;
-    
-    document.getElementById('pan-apos-aluguel').textContent = fmt(aluguel);
-    document.getElementById('pan-apos-sobra').textContent = fmt(sobra);
-    
-    // ===== BLINDAGEM =====
-    const RENDA_INICIAL = 10000;
-    const INFLACAO_SALARIAL = 0.10;
-    const rendaMes = RENDA_INICIAL * Math.pow(1 + INFLACAO_SALARIAL, mes / 12);
-    const parcelaAtual = useReduzida && mes <= 44 
-        ? ((credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL) * 0.6
-        : (credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL;
-    const peso = (parcelaAtual / rendaMes) * 100;
-    const tendencia = peso < 5 ? '↓ Diminuindo' : peso < 10 ? '→ Estável' : '↑ Atenção';
-    
-    document.getElementById('pan-blind-peso').textContent = peso.toFixed(1) + '%';
-    document.getElementById('pan-blind-tendencia').textContent = tendencia;
-    
-    // ===== GRÁFICO =====
-    const labels = [];
-    const dataVenda = [];
-    const dataInvest = [];
-    const dataApos = [];
-    const dataBlind = [];
-    
-    for (let m = 1; m <= Math.min(mes, 60); m++) {
-        labels.push(m);
-        
-        // Venda: ROI acumulado
-        const txIncc = Math.pow(1 + INCC_ANUAL, m / 12) - 1;
-        const credCorr = credito * (1 + txIncc);
-        const vend = credCorr * 0.25;
-        let inv = 0;
-        
-        if (modalidade === 'lance') {
-            const lanc = credCorr * 0.25;
-            const pIntegral = (credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL;
-            const pReduzida = pIntegral * 0.6;
-            if (useReduzida) {
-                const mRed = Math.min(m, 44);
-                const mInt = Math.max(0, m - 44);
-                inv = lanc + (pReduzida * mRed) + (pIntegral * mInt);
-            } else {
-                inv = lanc + (pIntegral * m);
-            }
-        } else {
-            const pIntegral = (credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL;
-            const pReduzida = pIntegral * 0.6;
-            if (useReduzida) {
-                const mRed = Math.min(m, 44);
-                const mInt = Math.max(0, m - 44);
-                inv = (pReduzida * mRed) + (pIntegral * mInt);
-            } else {
-                inv = pIntegral * m;
-            }
-        }
-        
-        const roiV = ((vend - inv) / inv) * 100;
-        dataVenda.push(roiV);
-        
-        // Investimento: Rentabilidade anualizada
-        dataInvest.push(rendAdemicon * 100);
-        
-        // Aposentadoria: Yield %
-        dataApos.push(YIELD * 100);
-        
-        // Blindagem: Peso da parcela
-        const rM = RENDA_INICIAL * Math.pow(1 + INFLACAO_SALARIAL, m / 12);
-        const pM = useReduzida && m <= 44 
-            ? ((credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL) * 0.6
-            : (credito * TAXA_ADM_TOTAL) / PRAZO_TOTAL;
-        const pB = (pM / rM) * 100;
-        dataBlind.push(pB);
-    }
-    
-    // Criar/atualizar gráfico
-    const ctx = document.getElementById('panoramaChart');
-    if (chartPanorama) chartPanorama.destroy();
-    
-    chartPanorama = new Chart(ctx, {
-        type: 'line',
-        data: {
-            labels: labels,
-            datasets: [
-                {
-                    label: 'Venda (ROI %)',
-                    data: dataVenda,
-                    borderColor: '#dc2626',
-                    backgroundColor: 'rgba(220, 38, 38, 0.1)',
-                    tension: 0.4,
-                    borderWidth: 3
-                },
-                {
-                    label: 'Investimento (% a.a.)',
-                    data: dataInvest,
-                    borderColor: '#f59e0b',
-                    backgroundColor: 'rgba(245, 158, 11, 0.1)',
-                    tension: 0,
-                    borderWidth: 3,
-                    borderDash: [5, 5]
-                },
-                {
-                    label: 'Aposentadoria (Yield %)',
-                    data: dataApos,
-                    borderColor: '#3b82f6',
-                    backgroundColor: 'rgba(59, 130, 246, 0.1)',
-                    tension: 0,
-                    borderWidth: 3,
-                    borderDash: [5, 5]
-                },
-                {
-                    label: 'Blindagem (Peso %)',
-                    data: dataBlind,
-                    borderColor: '#a855f7',
-                    backgroundColor: 'rgba(168, 85, 247, 0.1)',
-                    tension: 0.4,
-                    borderWidth: 3
-                }
-            ]
-        },
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-                legend: {
-                    display: true,
-                    labels: {
-                        color: '#a1a1aa',
-                        font: {size: 11, weight: 'bold'}
-                    }
-                },
-                tooltip: {
-                    backgroundColor: 'rgba(0,0,0,0.9)',
-                    titleColor: '#fff',
-                    bodyColor: '#a1a1aa',
-                    borderColor: '#3f3f46',
-                    borderWidth: 1,
-                    padding: 12,
-                    displayColors: true,
-                    callbacks: {
-                        label: function(context) {
-                            return context.dataset.label + ': ' + context.parsed.y.toFixed(1) + '%';
-                        }
-                    }
-                }
-            },
-            scales: {
-                x: {
-                    grid: {color: '#27272a'},
-                    ticks: {color: '#71717a', font: {size: 10}}
-                },
-                y: {
-                    grid: {color: '#27272a'},
-                    ticks: {
-                        color: '#71717a',
-                        font: {size: 10},
-                        callback: v => v + '%'
-                    }
-                }
-            }
-        }
-    });
-    
-    dadosPanorama = {credito, mes, modalidade, useReduzida, lucroVenda, roiVenda, patrimonioFinal, aluguel, sobra, peso};
-}
-
-// Event listeners Panorama
-window.addEventListener('load', () => {
-    ['pan-input-credito', 'pan-input-mes', 'pan-toggle-lance', 'pan-toggle-reduzida'].forEach(id => {
-        const el = document.getElementById(id);
-        if (el) el.addEventListener('input', calculatePanorama);
-    });
-});
-
 
 // Atualizar no load
 window.addEventListener('load', updateWhatsAppLink);
@@ -2961,6 +3127,599 @@ Time BellStorm_`;
     });
 }
 </script>
+
+
+
+
+
+<style>
+/* ===== COMO FUNCIONA: ANIMAÇÕES ===== */
+
+/* Moedas voando para o centro — replica sendMoney do TSX */
+@keyframes cfCoin {
+    0%   { left:var(--sx); top:var(--sy); opacity:0; transform:translate(-50%,-50%) scale(.5); }
+    12%  { left:var(--sx); top:var(--sy); opacity:1; transform:translate(-50%,-50%) scale(1.2); }
+    52%  { left:50%;       top:50%;       opacity:1; transform:translate(-50%,-50%) scale(.8); }
+    60%  { left:50%;       top:50%;       opacity:0; transform:translate(-50%,-50%) scale(.4); }
+    100% { left:50%;       top:50%;       opacity:0; }
+}
+.cf-coin {
+    position:absolute;
+    width:22px; height:22px;
+    border-radius:50%;
+    background:#34d399;
+    border:2px solid #065f46;
+    animation:cfCoin 2.6s infinite ease-in-out;
+    pointer-events:none;
+    z-index:10;
+}
+.cf-coin::after {
+    content:'$';
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:11px;
+    font-weight:900;
+    line-height:22px;
+    text-align:center;
+}
+
+/* Pulso do Fundo Comum — só box-shadow + scale no RING interno, sem mexer no translate */
+@keyframes cfVaultPulse {
+    0%,100% { box-shadow:0 0 16px rgba(220,38,38,.35); transform:scale(1); }
+    50%     { box-shadow:0 0 52px rgba(220,38,38,.8);  transform:scale(1.14); }
+}
+.cf-vault-pulse { animation:cfVaultPulse 2.8s infinite ease-in-out !important; }
+
+/* Linhas tracejadas girando */
+@keyframes cfDash { to { stroke-dashoffset:-1000; } }
+.cf-dash { animation:cfDash 22s linear infinite; }
+</style>
+
+<script>
+// ===== COMO FUNCIONA: LÓGICA DOS PASSOS =====
+var cfStep = 0;
+var cfSlides = [
+    {
+        title: "A União do Grupo",
+        subtitle: "Passo 1 de 5 — Pessoas com o mesmo objetivo",
+        content: "Tudo começa com a formação de um grupo. Pessoas que têm o mesmo objetivo de vida — comprar um imóvel, um carro ou contratar um serviço — se unem através da Ademicon.",
+        details: [], obs: null
+    },
+    {
+        title: "O Fundo Comum",
+        subtitle: "Passo 2 de 5 — A força da poupança coletiva",
+        content: "Todo mês cada participante paga sua parcela. Esse dinheiro se junta no centro formando o Fundo Comum — uma grande poupança coletiva, sem juros bancários, gerida com total segurança pela Ademicon.",
+        details: [], obs: null
+    },
+    {
+        title: "A Assembleia",
+        subtitle: "Passo 3 de 5 — O grande momento do mês",
+        content: "Todo mês acontece a Assembleia. Com o Fundo Comum acumulado, o grupo ganha poder de compra! Uma cota é contemplada por sorteio (Loteria Federal) e outras por lance.",
+        details: [
+            "Sorteio: Fator sorte — todos têm as mesmas chances.",
+            "Lance: Vence quem ofertar a maior antecipação de parcelas (Livre, Fixo ou Embutido)."
+        ],
+        obs: null
+    },
+    {
+        title: "A Contemplação",
+        subtitle: "Passo 4 de 5 — Carta de crédito na mão",
+        content: "Os contemplados recebem suas Cartas de Crédito — equivale a dinheiro à vista, garantindo excelente poder de negociação para comprar o bem desejado.",
+        details: [],
+        obs: "Destaque Ademicon: Como nossos grupos possuem excelente saúde financeira e alta arrecadação, é muito comum que, além do sorteio, várias outras pessoas sejam contempladas por lance na mesma assembleia!"
+    },
+    {
+        title: "O Ciclo Continua",
+        subtitle: "Passo 5 de 5 — Compromisso com o grupo",
+        content: "Mesmo após receber as chaves do bem, os contemplados continuam pagando as parcelas normalmente até o fim do prazo. Isso garante que o Fundo Comum permaneça forte para que todos sejam contemplados.",
+        details: [], obs: null
+    }
+];
+
+function cfRender() {
+    var s = cfSlides[cfStep];
+
+    // Texto
+    document.getElementById('cf-step-label').innerText = 'Passo ' + (cfStep+1) + ' de 5';
+    document.getElementById('cf-title').innerText = s.title;
+    document.getElementById('cf-subtitle').innerText = s.subtitle;
+    document.getElementById('cf-content').innerText = s.content;
+
+    // Dots
+    for (var i = 0; i < 5; i++) {
+        var d = document.getElementById('cf-dot-'+i);
+        if (!d) continue;
+        d.style.width  = i === cfStep ? '32px' : '8px';
+        d.style.background = i === cfStep ? '#dc2626' : '#3f3f46';
+    }
+
+    // Details
+    var dl = document.getElementById('cf-details');
+    if (s.details && s.details.length > 0) {
+        dl.classList.remove('hidden');
+        for (var j = 0; j < 2; j++) {
+            var li = document.getElementById('cf-d'+j);
+            if (!li) continue;
+            if (s.details[j]) {
+                li.style.display = 'flex';
+                li.querySelector('span:last-child').innerText = s.details[j];
+            } else {
+                li.style.display = 'none';
+            }
+        }
+    } else {
+        dl.classList.add('hidden');
+    }
+
+    // Obs
+    var ob = document.getElementById('cf-obs');
+    if (s.obs) {
+        ob.classList.remove('hidden');
+        document.getElementById('cf-obs-text').innerText = s.obs;
+    } else {
+        ob.classList.add('hidden');
+    }
+
+    // Botão next
+    var btn = document.getElementById('cf-next');
+    if (cfStep < 4) {
+        btn.style.background = '#dc2626';
+        btn.innerHTML = 'Avançar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>';
+    } else {
+        btn.style.background = '#059669';
+        btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.5"/></svg> Reiniciar';
+    }
+
+    // Botão prev
+    var prev = document.getElementById('cf-prev');
+    prev.style.opacity = cfStep === 0 ? '.3' : '1';
+    prev.style.cursor  = cfStep === 0 ? 'not-allowed' : 'pointer';
+
+    // ====== VISUAL STAGE ======
+
+    // Passo 0: participantes aparecem um a um
+    for (var k = 0; k < 6; k++) {
+        var p = document.getElementById('cf-p'+k);
+        if (!p) continue;
+        if (cfStep >= 0) {
+            p.style.opacity = '1';
+            p.style.transform = 'translate(-50%,-50%) scale(1)';
+        }
+    }
+
+    // Highlight SORTEIO/LANCE nos passos 2+
+    var contemp = [
+        { id:0, cor:'#7c3aed', shadow:'rgba(124,58,237,.6)' },
+        { id:1, cor:'#d97706', shadow:'rgba(217,119,6,.6)'  },
+        { id:2, cor:'#d97706', shadow:'rgba(217,119,6,.6)'  }
+    ];
+    contemp.forEach(function(c) {
+        var av  = document.getElementById('cf-p'+c.id+'-av');
+        var tag = document.getElementById('cf-p'+c.id+'-tag');
+        var key = document.getElementById('cf-p'+c.id+'-key');
+        if (!av) return;
+        if (cfStep >= 2) {
+            av.style.background  = c.cor;
+            av.style.boxShadow   = '0 0 28px ' + c.shadow;
+            av.style.transform   = 'scale(1.18)';
+            if (tag) tag.style.opacity = '1';
+        } else {
+            av.style.background  = '#3f3f46';
+            av.style.boxShadow   = 'none';
+            av.style.transform   = 'scale(1)';
+            if (tag) tag.style.opacity = '0';
+        }
+        if (key) key.style.opacity = cfStep >= 3 ? '1' : '0';
+    });
+
+    // Fundo Comum
+    var fundo = document.getElementById('cf-fundo');
+    var fundoRing = document.getElementById('cf-fundo-ring');
+    if (cfStep >= 1) {
+        fundo.style.opacity   = '1';
+        fundo.style.transform = 'translate(-50%,-50%) scale(1)';
+    } else {
+        fundo.style.opacity   = '0';
+        fundo.style.transform = 'translate(-50%,-50%) scale(0.4)';
+    }
+    // Pulso nos passos 1 e 4
+    if (cfStep === 1 || cfStep === 4) {
+        fundoRing.classList.add('cf-vault-pulse');
+    } else {
+        fundoRing.classList.remove('cf-vault-pulse');
+        fundoRing.style.boxShadow = '0 0 20px rgba(220,38,38,.4)';
+        fundoRing.style.transform = '';
+    }
+
+    // Assembleia (passo 2)
+    var assem = document.getElementById('cf-assembleia');
+    if (cfStep === 2) {
+        assem.style.opacity   = '1';
+        assem.style.transform = 'translate(-50%,-50%) scale(1)';
+    } else {
+        assem.style.opacity   = '0';
+        assem.style.transform = 'translate(-50%,-50%) scale(0.4)';
+    }
+
+    // Moedas (passos 1 e 4)
+    var coins = document.getElementById('cf-coins');
+    coins.style.display = (cfStep === 1 || cfStep === 4) ? 'block' : 'none';
+
+    // Linhas SVG tracejadas (passo 4 — todos ligados ao fundo)
+    document.getElementById('cf-lines').style.opacity = cfStep === 4 ? '1' : '0';
+
+    // Linhas contínuas (passo 3 — contemplados → assembleia)
+    var linesAssem = document.getElementById('cf-lines-assembleia');
+    if (linesAssem) linesAssem.style.opacity = cfStep === 2 ? '1' : '0';
+}
+
+function cfNext() {
+    if (cfStep < 4) { cfStep++; } else { cfStep = 0; }
+    cfRender();
+}
+function cfPrev() {
+    if (cfStep > 0) { cfStep--; cfRender(); }
+}
+
+// switchTab já gerencia a inicialização da animação diretamente
+</script>
+
+
+<script>
+// ===== SIMULADOR DE LANCES =====
+var lanceTipo = 'fixo';
+var lanceCategoria = 'imovel';
+var lanceLivreTotal = 50;
+var lanceLivreEmbutido = 30;
+
+var fmtBRL = function(v) {
+    return new Intl.NumberFormat('pt-BR', {style:'currency', currency:'BRL'}).format(v || 0);
+};
+
+function setLanceTipo(tipo) {
+    lanceTipo = tipo;
+
+    // Resetar visual de todos os cards
+    var cores = { fixo: 'amber', '40': 'purple', livre: 'emerald' };
+    ['fixo','40','livre'].forEach(function(t) {
+        var card = document.getElementById('lance-card-' + t);
+        if (!card) return;
+        card.classList.remove(
+            'border-amber-500','border-purple-500','border-emerald-500',
+            'bg-amber-600/5','bg-purple-600/5','bg-emerald-600/5'
+        );
+        card.classList.add('border-zinc-800');
+    });
+
+    // Destacar card selecionado
+    var sel = document.getElementById('lance-card-' + tipo);
+    if (sel) {
+        sel.classList.remove('border-zinc-800');
+        if (tipo === 'fixo')  { sel.classList.add('border-amber-500','bg-amber-600/5'); }
+        if (tipo === '40')    { sel.classList.add('border-purple-500','bg-purple-600/5'); }
+        if (tipo === 'livre') { sel.classList.add('border-emerald-500','bg-emerald-600/5'); }
+    }
+
+    // Mostrar/esconder sliders do lance livre
+    var sliders = document.getElementById('lance-livre-sliders');
+    if (sliders) sliders.classList.toggle('hidden', tipo !== 'livre');
+
+    calcLance();
+}
+
+function setLanceCategoria(cat) {
+    lanceCategoria = cat;
+
+    var btnImovel  = document.getElementById('lance-cat-imovel');
+    var btnVeiculo = document.getElementById('lance-cat-veiculo');
+    if (cat === 'imovel') {
+        btnImovel.className  = 'py-2.5 px-2 text-xs font-black rounded-lg uppercase bg-red-600 text-white transition-all';
+        btnVeiculo.className = 'py-2.5 px-2 text-xs font-black rounded-lg uppercase bg-transparent text-zinc-500 transition-all';
+    } else {
+        btnVeiculo.className = 'py-2.5 px-2 text-xs font-black rounded-lg uppercase bg-red-600 text-white transition-all';
+        btnImovel.className  = 'py-2.5 px-2 text-xs font-black rounded-lg uppercase bg-transparent text-zinc-500 transition-all';
+    }
+
+    // Atualiza prazo e título do lance fixo
+    var prazoLabel = document.getElementById('lance-prazo-label');
+    var fixoTitle  = document.getElementById('lance-fixo-title');
+    var fixoDesc   = document.getElementById('lance-fixo-desc');
+    if (cat === 'imovel') {
+        if (prazoLabel) prazoLabel.innerText = 'Prazo padrão: 220 meses';
+        if (fixoTitle)  fixoTitle.innerText  = 'Lance Fixo 20%';
+        if (fixoDesc)   fixoDesc.innerText   = 'Você oferta exatamente 20% do saldo devedor. O grande diferencial é que você não precisa tirar dinheiro do bolso — o próprio lance é descontado da carta.';
+    } else {
+        if (prazoLabel) prazoLabel.innerText = 'Prazo padrão: 90 meses';
+        if (fixoTitle)  fixoTitle.innerText  = 'Lance Fixo 25%';
+        if (fixoDesc)   fixoDesc.innerText   = 'Você oferta exatamente 25% do saldo devedor. O grande diferencial é que você não precisa tirar dinheiro do bolso — o próprio lance é descontado da carta.';
+    }
+
+    calcLance();
+}
+
+function updateLanceLivre() {
+    var totalInput    = document.getElementById('lance-livre-total');
+    var embutidoInput = document.getElementById('lance-livre-embutido');
+    if (!totalInput || !embutidoInput) return;
+
+    lanceLivreTotal    = parseInt(totalInput.value);
+    lanceLivreEmbutido = parseInt(embutidoInput.value);
+
+    // Garante que embutido não ultrapasse total
+    if (lanceLivreEmbutido > lanceLivreTotal) {
+        lanceLivreEmbutido = lanceLivreTotal;
+        embutidoInput.value = lanceLivreTotal;
+    }
+    embutidoInput.max = lanceLivreTotal;
+
+    document.getElementById('lance-livre-total-label').innerText    = lanceLivreTotal + '%';
+    document.getElementById('lance-livre-embutido-label').innerText = lanceLivreEmbutido + '%';
+
+    calcLance();
+}
+
+function calcLance() {
+    var creditoSlider = document.getElementById('lance-credito');
+    if (!creditoSlider) return;
+    var credito = parseInt(creditoSlider.value);
+
+    // Label do slider
+    var creditoLabel = document.getElementById('lance-credito-label');
+    if (creditoLabel) creditoLabel.innerText = fmtBRL(credito);
+
+    // Taxa de administração
+    var adminRate  = lanceCategoria === 'imovel' ? 0.242 : 0.162;
+    var saldo      = credito * (1 + adminRate);
+    var lanceFixoPct = lanceCategoria === 'imovel' ? 20 : 25;
+
+    var totalPct   = 0;
+    var embutidoPct = 0;
+    var proprioPct  = 0;
+
+    if (lanceTipo === 'fixo') {
+        totalPct    = lanceFixoPct;
+        embutidoPct = lanceFixoPct;
+        proprioPct  = 0;
+    } else if (lanceTipo === '40') {
+        totalPct    = 40;
+        embutidoPct = 20;
+        proprioPct  = 20;
+    } else if (lanceTipo === 'livre') {
+        totalPct    = lanceLivreTotal;
+        embutidoPct = lanceLivreEmbutido;
+        proprioPct  = lanceLivreTotal - lanceLivreEmbutido;
+    }
+
+    var totalVal    = (saldo * totalPct)    / 100;
+    var embutidoVal = (saldo * embutidoPct) / 100;
+    var proprioVal  = (saldo * proprioPct)  / 100;
+    var creditoFinal = credito - embutidoVal;
+
+    // Preencher resultados
+    var el = function(id) { return document.getElementById(id); };
+    if (el('lance-res-saldo'))         el('lance-res-saldo').innerText         = fmtBRL(saldo);
+    if (el('lance-res-total'))         el('lance-res-total').innerText         = fmtBRL(totalVal) + ' (' + totalPct + '%)';
+    if (el('lance-res-embutido'))      el('lance-res-embutido').innerText      = fmtBRL(embutidoVal);
+    if (el('lance-res-proprio'))       el('lance-res-proprio').innerText       = fmtBRL(proprioVal);
+    if (el('lance-res-credito-final')) el('lance-res-credito-final').innerText = fmtBRL(creditoFinal);
+    if (el('lance-res-obs'))           el('lance-res-obs').innerText           = 'Após dedução do lance embutido de ' + fmtBRL(embutidoVal);
+}
+
+// Lance é inicializado dentro do switchTab quando a aba como-funciona abre
+</script>
+
+
+<!-- ===== OVERLAY DOS MODAIS ===== -->
+<div id="modal-overlay" onclick="fecharModal()" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[200] hidden flex items-center justify-center p-4">
+</div>
+
+<!-- ===== MODAL IMÓVEL ===== -->
+<div id="modal-imovel" class="fixed inset-0 z-[300] hidden flex items-center justify-center p-4">
+    <div class="bg-zinc-950 border border-red-600/40 rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl">
+        <div class="p-6 border-b border-zinc-800 flex items-center justify-between sticky top-0 bg-zinc-950 rounded-t-3xl">
+            <div class="flex items-center gap-3">
+                <div class="bg-red-600/20 p-3 rounded-xl">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D03025" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <div>
+                    <h2 class="font-black text-white text-lg">Consórcio de Imóvel</h2>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest">220 a 240 meses · Correção INCC</p>
+                </div>
+            </div>
+            <button onclick="fecharModal()" class="text-zinc-600 hover:text-white transition-colors p-2 rounded-xl hover:bg-zinc-800">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="p-6 space-y-6">
+            <!-- O que pode ser feito -->
+            <div>
+                <h3 class="text-[10px] font-black text-red-400 uppercase tracking-widest mb-3 flex items-center justify-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg>
+                    O que pode ser feito?
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Comprar imóveis no Brasil ou no exterior</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Compra de lotes</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Compra de imóveis de leilão</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Construir ou reformar</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Investimento para revenda da carta</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Quitar financiamento imobiliário</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Planejamento de aposentadoria imobiliária</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-red-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Quitar saldo devedor de imóvel na planta</span></div>
+                </div>
+            </div>
+            <!-- Regras básicas -->
+            <div>
+                <h3 class="text-[10px] font-black text-zinc-400 uppercase tracking-widest mb-3 flex items-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    Regras básicas
+                </h3>
+                <div class="space-y-2">
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Grupos de <strong class="text-white">220 a 240 meses</strong> de prazo</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Correção anual pelo <strong class="text-white">INCC</strong> (Índice Nacional do Custo da Construção)</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Pode utilizar <strong class="text-white">FGTS</strong> para dar lance</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-red-600/10 rounded-xl border border-red-600/30"><span class="text-red-500 text-xs mt-0.5 shrink-0">★</span><span class="text-zinc-300 text-xs font-bold">Parcela reduzida até a contemplação</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== MODAL VEÍCULO ===== -->
+<div id="modal-veiculo" class="fixed inset-0 z-[300] hidden flex items-center justify-center p-4">
+    <div class="bg-zinc-950 border border-blue-600/40 rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl">
+        <div class="p-6 border-b border-zinc-800 flex items-center justify-between sticky top-0 bg-zinc-950 rounded-t-3xl">
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-600/20 p-3 rounded-xl">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                </div>
+                <div>
+                    <h2 class="font-black text-white text-lg">Consórcio de Veículo</h2>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest">90 meses · Correção INPC</p>
+                </div>
+            </div>
+            <button onclick="fecharModal()" class="text-zinc-600 hover:text-white transition-colors p-2 rounded-xl hover:bg-zinc-800">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="p-6 space-y-6">
+            <div>
+                <h3 class="text-[10px] font-black text-blue-400 uppercase tracking-widest mb-3 flex items-center justify-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg>
+                    O que pode ser feito?
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Carros e motos novos e seminovos</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Veículo para frotas empresariais</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Máquinas e equipamentos para agronegócio</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Renovação de frotas para empresas</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Máquinas e equipamentos para construção</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Caminhões, ônibus, implementos rodoviários</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Embarcações</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-blue-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Helicópteros e aeronaves</span></div>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-[10px] font-black text-zinc-400 uppercase tracking-widest mb-3 flex items-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    Regras básicas
+                </h3>
+                <div class="space-y-2">
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Grupos de <strong class="text-white">90 meses</strong> de prazo</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Correção anual pelo <strong class="text-white">INPC</strong> (Índice Nacional de Preços ao Consumidor)</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Veículos seminovos com até <strong class="text-white">8 anos de uso</strong></span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Existe um grupo específico para <strong class="text-white">motos abaixo de 300cc</strong></span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Alguns bens podem necessitar de garantia complementar</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-blue-600/10 rounded-xl border border-blue-600/30"><span class="text-blue-400 text-xs mt-0.5 shrink-0">★</span><span class="text-zinc-300 text-xs font-bold">Parcela reduzida por 24 meses ou até a contemplação (o que ocorrer primeiro)</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== MODAL SERVIÇO ===== -->
+<div id="modal-servico" class="fixed inset-0 z-[300] hidden flex items-center justify-center p-4">
+    <div class="bg-zinc-950 border border-emerald-600/40 rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl">
+        <div class="p-6 border-b border-zinc-800 flex items-center justify-between sticky top-0 bg-zinc-950 rounded-t-3xl">
+            <div class="flex items-center gap-3">
+                <div class="bg-emerald-600/20 p-3 rounded-xl">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </div>
+                <div>
+                    <h2 class="font-black text-white text-lg">Consórcio de Serviço</h2>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest">50 meses · Correção INPC</p>
+                </div>
+            </div>
+            <button onclick="fecharModal()" class="text-zinc-600 hover:text-white transition-colors p-2 rounded-xl hover:bg-zinc-800">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="p-6 space-y-6">
+            <div>
+                <h3 class="text-[10px] font-black text-emerald-400 uppercase tracking-widest mb-3 flex items-center justify-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg>
+                    O que pode ser feito?
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-emerald-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Viagens e intercâmbios</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-emerald-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Reformas, climatização e automação residencial (placas solares)</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-emerald-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Casamentos, formaturas, festas e eventos</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-emerald-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Especializações e cursos no Brasil ou exterior</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-emerald-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Procedimentos estéticos e cirurgias plásticas</span></div>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-[10px] font-black text-zinc-400 uppercase tracking-widest mb-3 flex items-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    Regras básicas
+                </h3>
+                <div class="space-y-2">
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Grupos de <strong class="text-white">50 meses</strong> de prazo</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Correção anual pelo <strong class="text-white">INPC</strong></span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Necessário apresentação de <strong class="text-white">contrato e NF</strong></span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Até R$20 mil: necessário <strong class="text-white">avalista</strong></span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Acima de R$20 mil: necessário <strong class="text-white">garantia real</strong> (bens)</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-emerald-600/10 rounded-xl border border-emerald-600/30"><span class="text-emerald-400 text-xs mt-0.5 shrink-0">★</span><span class="text-zinc-300 text-xs font-bold">Parcela reduzida por 12 meses ou até a contemplação (o que ocorrer primeiro)</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== MODAL OUTROS BENS MÓVEIS ===== -->
+<div id="modal-bens" class="fixed inset-0 z-[300] hidden flex items-center justify-center p-4">
+    <div class="bg-zinc-950 border border-amber-600/40 rounded-3xl w-full max-w-2xl max-h-[90vh] overflow-y-auto shadow-2xl">
+        <div class="p-6 border-b border-zinc-800 flex items-center justify-between sticky top-0 bg-zinc-950 rounded-t-3xl">
+            <div class="flex items-center gap-3">
+                <div class="bg-amber-600/20 p-3 rounded-xl">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+                </div>
+                <div>
+                    <h2 class="font-black text-white text-lg">Outros Bens Móveis</h2>
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-widest">100 meses · Correção INCC</p>
+                </div>
+            </div>
+            <button onclick="fecharModal()" class="text-zinc-600 hover:text-white transition-colors p-2 rounded-xl hover:bg-zinc-800">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="p-6 space-y-6">
+            <div>
+                <h3 class="text-[10px] font-black text-amber-400 uppercase tracking-widest mb-3 flex items-center justify-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><polyline points="20 6 9 17 4 12"/></svg>
+                    O que pode ser feito?
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-amber-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Animais para produção e reprodução (bovinos, ovinos, suínos, equinos e aves)</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-amber-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Infraestrutura: câmara fria, biodigestores, telhados refrigerados</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-amber-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Equipamentos de automação industrial e residencial</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-amber-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Equipamentos de refrigeração industrial, exaustores e cozinhas industriais</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-amber-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Pneus para veículos de grande porte e placas solares</span></div>
+                    <div class="flex items-center gap-2 p-3 bg-zinc-900 rounded-xl border border-zinc-800"><span class="text-amber-500 shrink-0">▸</span><span class="text-zinc-300 text-xs">Móveis planejados e bicicletas</span></div>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-[10px] font-black text-zinc-400 uppercase tracking-widest mb-3 flex items-center gap-2">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    Regras básicas
+                </h3>
+                <div class="space-y-2">
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Grupo de <strong class="text-white">100 meses</strong> de prazo</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Correção anual pelo <strong class="text-white">INCC</strong></span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Necessário <strong class="text-white">alienação do bem móvel + bem imóvel</strong> no nome do consorciado ou de terceiro</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Lance Fixo: permitido descontar (embutir) <strong class="text-white">100%</strong> do valor ofertado</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Lance Livre: <strong class="text-white">100% recursos próprios</strong></span></div>
+                    <div class="flex items-start gap-3 p-3 bg-zinc-900/50 rounded-xl border border-zinc-800/50"><span class="text-zinc-500 text-xs mt-0.5 shrink-0">•</span><span class="text-zinc-400 text-xs">Plano reduzido atual somente até <strong class="text-white">91 meses</strong> de prazo</span></div>
+                    <div class="flex items-start gap-3 p-3 bg-amber-600/10 rounded-xl border border-amber-600/30"><span class="text-amber-400 text-xs mt-0.5 shrink-0">★</span><span class="text-zinc-300 text-xs font-bold">Parcela reduzida por 24 meses ou até a contemplação (o que ocorrer primeiro)</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
 
 </body>
 </html>
